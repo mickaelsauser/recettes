@@ -1,0 +1,580 @@
+{
+ "maj": "2026-12-01T15:25+00:00",
+ "recettes": [
+  {
+   "titre": "Spaghetti aux crevettes, tomates et citron",
+   "temps": 20,
+   "difficulte": "facile",
+   "resume": "Des spaghetti rapides avec crevettes juteuses, tomates cerises et une touche de citron.",
+   "astuce": "Ajoute un peu d'eau de cuisson des pâtes pour une sauce bien onctueuse.",
+   "ingredients": [
+    {
+     "nom": "Spaghetti No.3",
+     "quantite": "200 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "7.50"
+    },
+    {
+     "nom": "Crevettes crues décortiquées",
+     "quantite": "250 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "4.45"
+    },
+    {
+     "nom": "Tomates cerises sur branche",
+     "quantite": "200 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "2.50"
+    },
+    {
+     "nom": "Jus de citron Sicilia",
+     "quantite": "2 c. à soupe",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "2.60"
+    },
+    {
+     "nom": "Ail",
+     "quantite": "2 gousses",
+     "action": false
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": "2 c. à soupe",
+     "action": false
+    },
+    {
+     "nom": "Persil",
+     "quantite": "1 petit bouquet",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Cuire les spaghetti dans l'eau bouillante salée selon l'emballage.",
+    "Chauffer l'huile d'olive et faire revenir l'ail émincé 1 minute.",
+    "Ajouter les tomates cerises coupées en deux et cuire 4 minutes.",
+    "Ajouter les crevettes et cuire 3 à 4 minutes jusqu'à ce qu'elles soient roses.",
+    "Égoutter les pâtes en gardant un peu d'eau de cuisson, puis les mélanger à la sauce avec le jus de citron.",
+    "Parsemer de persil ciselé, saler, poivrer et servir."
+   ]
+  },
+  {
+   "titre": "Cordon bleu, brocoli vapeur et pommes de terre grenaille",
+   "temps": 35,
+   "difficulte": "facile",
+   "resume": "Un classique suisse croustillant servi avec du brocoli et des petites pommes de terre rôties.",
+   "astuce": "Laisse reposer le cordon bleu 2 minutes avant de le couper pour que le fromage ne coule pas partout.",
+   "ingredients": [
+    {
+     "nom": "Cordon bleu Appenzeller",
+     "quantite": "2 pièces",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "5.75"
+    },
+    {
+     "nom": "Brocoli",
+     "quantite": "500 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "1.20"
+    },
+    {
+     "nom": "Baby-Kartoffeln Celtiane",
+     "quantite": "400 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "3.60"
+    },
+    {
+     "nom": "Huile de colza",
+     "quantite": "2 c. à soupe",
+     "action": false
+    },
+    {
+     "nom": "Beurre",
+     "quantite": "20 g",
+     "action": false
+    },
+    {
+     "nom": "Citron",
+     "quantite": "1",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Préchauffer le four à 200 °C.",
+    "Couper les pommes de terre en deux, les mélanger à 1 c. à soupe d'huile, saler et enfourner 30 minutes.",
+    "Cuire les cordons bleus à la poêle dans l'huile restante, 6 à 7 minutes par face à feu moyen.",
+    "Cuire le brocoli en bouquets à la vapeur pendant 8 minutes.",
+    "Napper le brocoli de beurre fondu et de zeste de citron.",
+    "Servir le tout avec des quartiers de citron."
+   ]
+  },
+  {
+   "titre": "Rösti au jambon fumé, œuf au plat et salade de mâche",
+   "temps": 20,
+   "difficulte": "facile",
+   "resume": "Un plat rapide et réconfortant: rösti dorés, œufs au plat et salade croquante.",
+   "astuce": "Presse les rösti avec une spatule pour obtenir une belle croûte dorée.",
+   "ingredients": [
+    {
+     "nom": "Rösti au jambon fumé et fromage",
+     "quantite": "500 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "6.40"
+    },
+    {
+     "nom": "Nüsslisalat",
+     "quantite": "100 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "2.75"
+    },
+    {
+     "nom": "Œufs",
+     "quantite": "2",
+     "action": false
+    },
+    {
+     "nom": "Beurre à rôtir",
+     "quantite": "20 g",
+     "action": false
+    },
+    {
+     "nom": "Vinaigre balsamique",
+     "quantite": "1 c. à soupe",
+     "action": false
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": "2 c. à soupe",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Chauffer le beurre dans une grande poêle antiadhésive.",
+    "Étaler les rösti, presser et cuire 12 minutes à feu moyen en retournant à mi-cuisson.",
+    "Préparer la vinaigrette avec le vinaigre, l'huile, le sel et le poivre.",
+    "Cuire les œufs au plat dans une autre poêle.",
+    "Dresser les rösti avec un œuf chacun et la mâche assaisonnée."
+   ]
+  },
+  {
+   "titre": "Gratin de saucisses de veau St-Gall et gnocchi",
+   "temps": 40,
+   "difficulte": "facile",
+   "resume": "Des gnocchi gratinés avec saucisses de veau, sauce tomate et fromage fondant.",
+   "astuce": "Gratine sous le gril les 3 dernières minutes pour une belle croûte.",
+   "ingredients": [
+    {
+     "nom": "Saucisses de veau St-Gall",
+     "quantite": "2 pièces (260 g)",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "5.50"
+    },
+    {
+     "nom": "Rana Gnocchi di Patate",
+     "quantite": "500 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "11.55"
+    },
+    {
+     "nom": "Passata de tomates Longobardi",
+     "quantite": "300 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "7.–"
+    },
+    {
+     "nom": "Alfredo Mozzarella",
+     "quantite": "150 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "1.20"
+    },
+    {
+     "nom": "Oignon",
+     "quantite": "1",
+     "action": false
+    },
+    {
+     "nom": "Origan séché",
+     "quantite": "1 c. à café",
+     "action": false
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": "1 c. à soupe",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Préchauffer le four à 210 °C.",
+    "Faire revenir l'oignon émincé dans l'huile, ajouter la passata et l'origan, mijoter 10 minutes.",
+    "Couper les saucisses en rondelles et les saisir 3 minutes à la poêle.",
+    "Cuire les gnocchi 2 minutes dans l'eau bouillante salée et les égoutter.",
+    "Mélanger gnocchi, saucisses et sauce dans un plat à gratin.",
+    "Ajouter la mozzarella en morceaux et gratiner 15 minutes."
+   ]
+  },
+  {
+   "titre": "Pavé de saumon rôti, haricots verts et purée citronnée",
+   "temps": 30,
+   "difficulte": "facile",
+   "resume": "Un saumon à la peau croustillante servi avec haricots verts et purée au citron.",
+   "astuce": "Commence la cuisson côté peau, à feu moyen, sans trop bouger le poisson.",
+   "ingredients": [
+    {
+     "nom": "Lachsfilets mit Haut",
+     "quantite": "2 filets (300 g)",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "8.80"
+    },
+    {
+     "nom": "Haricots",
+     "quantite": "300 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "2.20"
+    },
+    {
+     "nom": "Jus de citron Sicilia",
+     "quantite": "2 c. à soupe",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "2.60"
+    },
+    {
+     "nom": "Pommes de terre farineuses",
+     "quantite": "500 g",
+     "action": false
+    },
+    {
+     "nom": "Lait",
+     "quantite": "100 ml",
+     "action": false
+    },
+    {
+     "nom": "Beurre",
+     "quantite": "20 g",
+     "action": false
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": "1 c. à soupe",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Éplucher les pommes de terre, les couper en morceaux et les cuire 20 minutes dans l'eau salée.",
+    "Écraser avec le lait chaud, le beurre et 1 c. à soupe de jus de citron.",
+    "Cuire les haricots 8 minutes à l'eau bouillante salée.",
+    "Assaisonner le saumon et le cuire à la poêle dans l'huile, 4 minutes côté peau, puis 2 minutes de l'autre côté.",
+    "Arroser du reste de jus de citron et servir avec la purée et les haricots."
+   ]
+  },
+  {
+   "titre": "Penne à la sauce bolognaise maison express",
+   "temps": 25,
+   "difficulte": "facile",
+   "resume": "Des penne généreux avec une sauce bolognaise enrichie de viande hachée et de champignons.",
+   "astuce": "Ajoute une pincée de sucre si la sauce te semble trop acide.",
+   "ingredients": [
+    {
+     "nom": "Penne Rigate No.66",
+     "quantite": "200 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "7.50"
+    },
+    {
+     "nom": "Sauce bolognaise Rummo",
+     "quantite": "340 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "8.70"
+    },
+    {
+     "nom": "Champignons braun",
+     "quantite": "150 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "3.16"
+    },
+    {
+     "nom": "Bœuf haché",
+     "quantite": "200 g",
+     "action": false
+    },
+    {
+     "nom": "Oignon",
+     "quantite": "1",
+     "action": false
+    },
+    {
+     "nom": "Grana Padano DOP",
+     "quantite": "30 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "7.80"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": "1 c. à soupe",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Cuire les penne dans l'eau bouillante salée.",
+    "Faire revenir l'oignon haché dans l'huile, ajouter le bœuf haché et saisir 5 minutes.",
+    "Ajouter les champignons émincés et cuire 4 minutes.",
+    "Verser la sauce bolognaise et chauffer 8 minutes.",
+    "Mélanger avec les pâtes et parsemer de Grana Padano râpé."
+   ]
+  },
+  {
+   "titre": "Émincé de poulet à la crème, champignons et rösti",
+   "temps": 30,
+   "difficulte": "facile",
+   "resume": "Un émincé de poulet crémeux aux champignons, servi avec des rösti dorés.",
+   "astuce": "Déglace avec un trait de moût de raisin pour une touche légèrement sucrée.",
+   "ingredients": [
+    {
+     "nom": "Émincé de poulet Optigal",
+     "quantite": "300 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "2.25"
+    },
+    {
+     "nom": "Champignons braun",
+     "quantite": "250 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "3.16"
+    },
+    {
+     "nom": "Rösti fixfertig",
+     "quantite": "500 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "5.–"
+    },
+    {
+     "nom": "Moût de raisin de Romandie",
+     "quantite": "100 ml",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "2.95"
+    },
+    {
+     "nom": "Crème entière",
+     "quantite": "150 ml",
+     "action": false
+    },
+    {
+     "nom": "Oignon",
+     "quantite": "1",
+     "action": false
+    },
+    {
+     "nom": "Beurre à rôtir",
+     "quantite": "30 g",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Cuire les rösti à la poêle avec un peu de beurre à rôtir pendant 12 minutes.",
+    "Saisir l'émincé de poulet dans une autre poêle 4 minutes, puis le réserver.",
+    "Faire revenir l'oignon et les champignons émincés 5 minutes.",
+    "Déglacer avec le moût de raisin et laisser réduire 2 minutes.",
+    "Ajouter la crème, remettre le poulet, saler, poivrer et mijoter 4 minutes.",
+    "Servir sur les rösti."
+   ]
+  },
+  {
+   "titre": "Curry jaune thaï aux crevettes et riz basmati",
+   "temps": 25,
+   "difficulte": "facile",
+   "resume": "Un curry doux et parfumé aux crevettes, brocoli et lait de coco.",
+   "astuce": "Ajoute les crevettes en dernier pour qu'elles restent tendres.",
+   "ingredients": [
+    {
+     "nom": "Tiger Kitchen Bio Thai Style Yellow Curry",
+     "quantite": "113 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "2.50"
+    },
+    {
+     "nom": "Crevettes crues décortiquées",
+     "quantite": "250 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "4.45"
+    },
+    {
+     "nom": "Brocoli",
+     "quantite": "250 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "1.20"
+    },
+    {
+     "nom": "Riz basmati",
+     "quantite": "150 g",
+     "action": false
+    },
+    {
+     "nom": "Lait de coco",
+     "quantite": "200 ml",
+     "action": false
+    },
+    {
+     "nom": "Oignon",
+     "quantite": "1",
+     "action": false
+    },
+    {
+     "nom": "Coriandre fraîche",
+     "quantite": "1 petit bouquet",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Cuire le riz selon les indications de l'emballage.",
+    "Faire revenir l'oignon émincé dans une casserole avec un peu d'huile.",
+    "Ajouter la pâte de curry et le lait de coco, porter à frémissement.",
+    "Ajouter le brocoli en petits bouquets et cuire 6 minutes.",
+    "Ajouter les crevettes et cuire 3 à 4 minutes.",
+    "Servir sur le riz avec de la coriandre."
+   ]
+  },
+  {
+   "titre": "Rôti de porc au moût de raisin et pommes de terre rôties",
+   "temps": 90,
+   "difficulte": "moyen",
+   "resume": "Un rôti de porc tendre, glacé au moût de raisin, parfait pour un dîner du week-end.",
+   "astuce": "Arrose le rôti régulièrement avec le jus de cuisson pour qu'il reste bien juteux.",
+   "ingredients": [
+    {
+     "nom": "Naturafarm Schweinsschulter Braten",
+     "quantite": "600 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "3.45"
+    },
+    {
+     "nom": "Moût de raisin de Romandie",
+     "quantite": "200 ml",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "2.95"
+    },
+    {
+     "nom": "Baby-Kartoffeln Celtiane",
+     "quantite": "500 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "3.60"
+    },
+    {
+     "nom": "Haricots",
+     "quantite": "250 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "2.20"
+    },
+    {
+     "nom": "Oignon",
+     "quantite": "1",
+     "action": false
+    },
+    {
+     "nom": "Thym",
+     "quantite": "3 brins",
+     "action": false
+    },
+    {
+     "nom": "Huile de colza",
+     "quantite": "2 c. à soupe",
+     "action": false
+    },
+    {
+     "nom": "Bouillon de légumes",
+     "quantite": "150 ml",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Préchauffer le four à 180 °C.",
+    "Saisir le rôti sur toutes ses faces dans une cocotte avec l'huile, saler et poivrer.",
+    "Ajouter l'oignon en quartiers, le thym, le moût de raisin et le bouillon.",
+    "Enfourner 1 heure en arrosant régulièrement.",
+    "Ajouter les pommes de terre coupées en deux autour du rôti pour les 40 dernières minutes.",
+    "Cuire les haricots 8 minutes à l'eau salée.",
+    "Laisser reposer le rôti 10 minutes, trancher et napper de jus."
+   ]
+  },
+  {
+   "titre": "Tortellini et saumon fumé en sauce crémeuse",
+   "temps": 20,
+   "difficulte": "facile",
+   "resume": "Des tortellini frais enrobés d'une sauce crémeuse au saumon fumé et aux petits pois.",
+   "astuce": "Ajoute le saumon hors du feu pour qu'il garde sa texture soyeuse.",
+   "ingredients": [
+    {
+     "nom": "Tortellini Anna's Best",
+     "quantite": "300 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "7.90"
+    },
+    {
+     "nom": "Saumon fumé Migros",
+     "quantite": "100 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "11.90"
+    },
+    {
+     "nom": "Kaffeerahm",
+     "quantite": "150 ml",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "1.79"
+    },
+    {
+     "nom": "Petits pois surgelés",
+     "quantite": "100 g",
+     "action": false
+    },
+    {
+     "nom": "Aneth",
+     "quantite": "quelques brins",
+     "action": false
+    },
+    {
+     "nom": "Citron",
+     "quantite": "1/2",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Cuire les tortellini dans l'eau bouillante salée selon l'emballage.",
+    "Chauffer la crème avec les petits pois dans une poêle 4 minutes.",
+    "Égoutter les tortellini et les ajouter à la sauce.",
+    "Hors du feu, ajouter le saumon fumé coupé en lanières et un filet de citron.",
+    "Parsemer d'aneth, poivrer et servir."
+   ]
+  }
+ ]
+}
