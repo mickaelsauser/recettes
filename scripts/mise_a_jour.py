@@ -32,23 +32,77 @@ ENTETES = {"User-Agent": "Mozilla/5.0 (recettes-familiales; une fois par semaine
 client = anthropic.Anthropic()
 
 
-def demander_json(modele: str, consigne: str, max_tokens: int = 8000):
-    """Envoie une consigne à Claude et renvoie la réponse JSON (dict)."""
+def demander(modele: str, consigne: str, schema: dict, max_tokens: int = 8000) -> dict:
+    """Demande à Claude de remplir un formulaire (outil) : la réponse est toujours un JSON valide."""
+    outil = {"name": "enregistrer", "description": "Enregistre le résultat.", "input_schema": schema}
+    derniere_erreur = None
     for essai in range(3):
-        rep = client.messages.create(
-            model=modele,
-            max_tokens=max_tokens,
-            messages=[{"role": "user", "content": consigne}],
-        )
-        texte = "".join(b.text for b in rep.content if b.type == "text")
-        debut, fin = texte.find("{"), texte.rfind("}")
-        if debut != -1 and fin > debut:
-            try:
-                return json.loads(texte[debut : fin + 1])
-            except json.JSONDecodeError:
-                pass
-        time.sleep(2 * (essai + 1))
-    raise RuntimeError("Claude n'a pas renvoyé de JSON valide.")
+        try:
+            rep = client.messages.create(
+                model=modele,
+                max_tokens=max_tokens,
+                tools=[outil],
+                tool_choice={"type": "tool", "name": "enregistrer"},
+                messages=[{"role": "user", "content": consigne}],
+            )
+            for bloc in rep.content:
+                if bloc.type == "tool_use":
+                    return bloc.input
+            derniere_erreur = f"pas de réponse structurée (stop_reason={rep.stop_reason})"
+        except anthropic.APIError as e:
+            derniere_erreur = e
+        print(f"  essai {essai + 1} raté : {derniere_erreur}")
+        time.sleep(3 * (essai + 1))
+    raise RuntimeError(f"Claude n'a pas pu répondre : {derniere_erreur}")
+
+
+TEXTE = {"type": "string"}
+SCHEMA_ACTIONS = {
+    "type": "object",
+    "properties": {
+        "items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "produit": TEXTE, "original": TEXTE, "prix": TEXTE, "ancien": TEXTE,
+                    "rabais": {"type": ["integer", "null"]}, "fin": TEXTE,
+                },
+                "required": ["produit", "prix"],
+            },
+        }
+    },
+    "required": ["items"],
+}
+SCHEMA_RECETTES = {
+    "type": "object",
+    "properties": {
+        "recettes": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "titre": TEXTE, "resume": TEXTE, "temps": {"type": "integer"}, "difficulte": TEXTE,
+                    "ingredients": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "nom": TEXTE, "quantite": TEXTE, "action": {"type": "boolean"},
+                                "magasin": {"type": ["string", "null"]}, "prix": {"type": ["string", "null"]},
+                            },
+                            "required": ["nom", "quantite", "action"],
+                        },
+                    },
+                    "etapes": {"type": "array", "items": TEXTE},
+                    "astuce": TEXTE,
+                },
+                "required": ["titre", "temps", "ingredients", "etapes"],
+            },
+        }
+    },
+    "required": ["recettes"],
+}
 
 
 def texte_de_la_page(url: str) -> str | None:
@@ -68,27 +122,30 @@ def lire_actions(nom: str, slug: str) -> list[dict]:
     for page in range(1, PAGES_MAX + 1):
         url = f"https://www.aktionis.ch/vendors/{slug}" + (f"/{page}" if page > 1 else "")
         texte = texte_de_la_page(url)
-        if not texte or texte == precedent:
+        if not texte or texte == precedent or not re.search(r"\d+\.\d\d", texte):
             break
         precedent = texte
-        donnees = demander_json(
+        try:
+            donnees = demander(
             MODELE_LECTURE,
             f"""Voici le texte d'une page du site suisse aktionis.ch avec des actions {nom}. Nous sommes le {aujourd_hui}.
 Garde UNIQUEMENT les produits alimentaires utiles pour cuisiner un repas : viande, poisson, légumes, fruits,
 fromages et produits laitiers, pâtes, riz, sauces, conserves, pommes de terre, pain, plats préparés.
 Ignore : l'alcool, les boissons, les chips et snacks, les biscuits, bonbons et chocolats (sauf chocolat à cuisiner),
 le café et le thé, la nourriture pour animaux et tout ce qui n'est pas de la nourriture.
-Si la page ne contient aucune action, renvoie {{"items": [], "vide": true}}.
+S'il n'y a aucun produit à garder, renvoie une liste vide.
 Pour chaque produit : "produit" (nom court traduit en français avec la quantité, ex. "Brocoli 500 g"),
 "original" (nom d'origine), "prix" (prix action en CHF, texte, ex. "1.20"), "ancien" (ancien prix ou ""),
 "rabais" (nombre entier de pourcents ou null), "fin" (fin de validité AAAA-MM-JJ, ou "").
-Réponds uniquement en JSON : {{"items": [...], "vide": false}}
+Enregistre le résultat avec l'outil.
 
 TEXTE :
 {texte[:40000]}""",
+            SCHEMA_ACTIONS,
         )
-        if donnees.get("vide"):
-            break
+        except RuntimeError as e:
+            print(f"{nom} page {page} ignorée : {e}")
+            continue
         for p in donnees.get("items", []):
             cle = (p.get("original") or p.get("produit") or "").lower()
             if p.get("produit") and cle not in vus:
@@ -111,7 +168,7 @@ TEXTE :
 def creer_recettes(actions: list[dict], gouts: dict) -> list[dict]:
     exclus = sorted({x for p in gouts.get("personnes", []) for x in p.get("exclus", [])})
     liste = [{"m": a["magasin"], "p": a["produit"], "prix": a["prix"]} for a in actions]
-    donnees = demander_json(
+    donnees = demander(
         MODELE_RECETTES,
         f"""Tu es un cuisinier de Suisse romande. Propose {NB_RECETTES} recettes de plats principaux variés pour 2 personnes, en français.
 Règles :
@@ -123,8 +180,8 @@ Règles :
 - Les autres ingrédients doivent être faciles à trouver chez Coop ou Migros. Quantités pour 2 personnes, unités métriques.
 - Pour chaque ingrédient qui vient de la liste des actions, mets "action": true avec son "magasin" et son "prix".
 Actions disponibles (JSON) : {json.dumps(liste, ensure_ascii=False)}
-Réponds uniquement en JSON :
-{{"recettes":[{{"titre":"","resume":"une phrase","temps":30,"difficulte":"facile","ingredients":[{{"nom":"","quantite":"","action":false,"magasin":null,"prix":null}}],"etapes":[""],"astuce":"une astuce courte"}}]}}""",
+Enregistre les recettes avec l'outil ("resume" = une phrase, "temps" en minutes, "difficulte" = facile ou moyen, "astuce" = une astuce courte).""",
+        SCHEMA_RECETTES,
         max_tokens=16000,
     )
     return [r for r in donnees.get("recettes", []) if r.get("titre")]
