@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qu'est-ce qu'on mange ?</title>
+<meta name="theme-color" content="#1d4a36">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1c16);--ink:light-dark(#14201a,#eef3ef);--soft:light-dark(#5b6b62,#a9b8af);
+--band:light-dark(#1d4a36,#163a2a);--bandInk:#f4f8f2;--tag:#ffd447;--tagInk:#2a2000;--tom:light-dark(#d93b25,#ff6a50);
+--card:light-dark(#f4f7f3,#16271f);--line:light-dark(#dbe4dd,#29402f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(22px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+header{background:var(--band);color:var(--bandInk);padding-bottom:0}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0;font-weight:800;font-stretch:90%;text-wrap:balance}
+.sub{margin:8px 0 0;opacity:.85;max-width:60ch}
+.status{display:inline-flex;gap:8px;align-items:center;margin-top:14px;background:var(--tag);color:var(--tagInk);font-weight:700;padding:6px 12px 6px 10px;border-radius:4px 14px 14px 4px;font-size:14px}
+.status.old{background:var(--tom);color:#fff}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.5}
+nav{display:flex;gap:4px;margin-top:22px;overflow-x:auto}
+nav a{flex:none;color:var(--bandInk);text-decoration:none;padding:12px 16px;border-radius:10px 10px 0 0;font-weight:600;min-height:44px}
+nav a[aria-current]{background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid var(--tag);outline-offset:2px}
+section[hidden]{display:none}
+h2{font-size:24px;line-height:1.15;margin:0 0 6px;font-weight:800;font-stretch:95%}
+.hint{color:var(--soft);font-size:14px;margin:0 0 16px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+label{display:block;font-size:14px;font-weight:600;color:var(--soft);margin-bottom:4px}
+input,select{font:inherit;font-size:16px;width:100%;min-height:44px;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button,a.btn{font:inherit;font-weight:700;min-height:44px;padding:9px 16px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+a.btn.go{background:var(--tom);border-color:var(--tom);color:#fff}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin-top:20px}
+.rc{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--card);display:flex;flex-direction:column;gap:10px}
+.rc h3{margin:0;font-size:22px;line-height:1.15;font-stretch:92%;text-wrap:balance}
+.meta{color:var(--soft);font-size:14px}
+.rc ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.rc ul li{display:flex;justify-content:space-between;gap:10px}
+.rc ol{margin:0;padding-left:20px}
+.rc ol li{margin-bottom:4px}
+.tag{flex:none;background:var(--tag);color:var(--tagInk);font-size:13px;font-weight:700;padding:1px 8px 1px 6px;border-radius:3px 10px 10px 3px;white-space:nowrap;align-self:start}
+.tip{font-size:14px;border-left:3px solid var(--tag);padding-left:10px;color:var(--soft);margin:0}
+.rc .row{margin-top:auto}
+.empty{border:2px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--soft);margin-top:16px}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--soft);font-weight:600}
+td.n{text-align:right;white-space:nowrap}
+.store{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:26px}
+.store h3{margin:0;font-size:20px}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-weight:600}
+.shop{margin-top:18px}
+.shop h3{margin:0 0 6px;font-size:18px}
+.item{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.item input{width:22px;height:22px;min-height:22px;flex:none}
+.item.done span{text-decoration:line-through;color:var(--soft)}
+.item span{flex:1}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.scroll{overflow-x:auto}
+.fine{font-size:13px;color:var(--soft);margin-top:30px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--soft);font-size:13px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.rc{animation:up .35s ease both}@keyframes up{from{opacity:0;transform:translateY(8px)}}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <h1>Qu'est-ce qu'on mange&nbsp;?</h1>
+    <p class="sub">Les recettes de la semaine pour deux, avec les actions Coop et Migros, sans ce qu'on n'aime pas.</p>
+    <div class="status" id="status">Chargement…</div>
+    <nav id="nav">
+      <a href="#recettes">Recettes</a>
+      <a href="#actions">Actions</a>
+      <a href="#gouts">On n'aime pas</a>
+      <a href="#courses">Liste de courses</a>
+      <a href="#favoris">Favoris</a>
+    </nav>
+  </div>
+</header>
+
+<main class="band"><div class="wrap">
+
+<section id="v-recettes">
+  <div class="controls">
+    <div><label for="f-t">Temps maximum</label>
+      <select id="f-t"><option value="999">Peu importe</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option></select></div>
+    <div><label for="f-m">Actions de</label>
+      <select id="f-m"><option value="">Coop et Migros</option><option>Coop</option><option>Migros</option></select></div>
+    <div><label for="f-q">Chercher</label><input id="f-q" type="search" placeholder="ex. poulet, pâtes…"></div>
+  </div>
+  <p class="meta" id="rec-info"></p>
+  <div class="grid" id="rec-out"></div>
+</section>
+
+<section id="v-actions" hidden>
+  <h2>Les actions de la semaine</h2>
+  <p class="hint">Le robot va les chercher chaque jeudi matin sur aktionis.ch et garde ce qui sert à cuisiner.</p>
+  <div id="act-out"></div>
+</section>
+
+<section id="v-gouts" hidden>
+  <h2>Ce qu'on ne mange pas</h2>
+  <p class="hint">Ces aliments ne sont jamais utilisés dans les recettes. Pour modifier la liste, clique sur le bouton&nbsp;: les recettes se refont toutes seules quelques minutes après.</p>
+  <div class="people" id="people"></div>
+  <p id="consignes"></p>
+  <a class="btn go" id="edit-gouts" href="#" target="_blank" rel="noopener">Modifier la liste sur GitHub ↗</a>
+</section>
+
+<section id="v-courses" hidden>
+  <h2>Liste de courses</h2>
+  <p class="hint">Ajoute les ingrédients d'une recette avec «&nbsp;Ajouter aux courses&nbsp;». La liste est gardée sur cet appareil&nbsp;; utilise «&nbsp;Envoyer&nbsp;» pour la partager.</p>
+  <form class="row" id="f-shop"><input id="s-t" placeholder="Ajouter un article…" style="flex:1 1 220px"><select id="s-m" style="width:auto"><option value="">Le reste</option><option>Coop</option><option>Migros</option></select><button type="submit">Ajouter</button></form>
+  <div id="shop-out"></div>
+  <div class="row" style="margin-top:16px"><button id="b-send">Envoyer la liste</button><button id="b-clear">Retirer les articles cochés</button><span class="meta" id="shop-msg"></span></div>
+</section>
+
+<section id="v-favoris" hidden>
+  <h2>Nos recettes préférées</h2>
+  <p class="hint">Les recettes gardées avec «&nbsp;Garder&nbsp;» (sur cet appareil).</p>
+  <div class="grid" id="fav-out"></div>
+</section>
+
+<p class="fine">Actions tirées d'aktionis.ch, parfois incomplètes ou épuisées&nbsp;: vérifie en magasin. Recettes proposées par Claude.</p>
+</div></main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtD=iso=>{if(!iso)return'';const[y,m,d]=iso.split('-');return +d+'.'+ +m+'.'};
+const today=()=>new Date().toISOString().slice(0,10);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const S={actions:null,recettes:null,gouts:null,courses:store.get('courses',[]),favs:store.get('favoris',[])};
+
+/* lien d'édition de gouts.json (déduit de l'adresse github.io) */
+const owner=location.hostname.split('.')[0],repo=location.pathname.split('/').filter(Boolean)[0]||'recettes';
+$('edit-gouts').href=`https://github.com/${owner}/${repo}/edit/main/gouts.json`;
+
+/* navigation */
+const views=['recettes','actions','gouts','courses','favoris'];
+function route(){const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'recettes';
+  for(const n of views)$('v-'+n).hidden=n!==v;
+  for(const a of $('nav').children){if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}}
+addEventListener('hashchange',route);route();
+
+/* recettes */
+function card(r,k,fav){const ing=r.ingredients||[];
+  return `<article class="rc"><h3>${esc(r.titre)}</h3><div class="meta">${r.temps?esc(r.temps)+' min · ':''}${esc(r.difficulte||'')}${r.resume?' — '+esc(r.resume):''}</div>
+  <ul>${ing.map(x=>`<li><span>${esc(x.quantite)} ${esc(x.nom)}</span>${x.action&&x.magasin?`<span class="tag">${esc(x.magasin)}${x.prix?' '+esc(x.prix):''}</span>`:''}</li>`).join('')}</ul>
+  <details><summary>Préparation (${(r.etapes||[]).length} étapes)</summary><ol>${(r.etapes||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></details>
+  ${r.astuce?`<p class="tip">${esc(r.astuce)}</p>`:''}
+  <div class="row"><button data-shop="${k}">Ajouter aux courses</button>${fav?`<button data-unfav="${k}">Retirer</button>`:`<button data-fav="${k}">${S.favs.some(f=>f.titre===r.titre)?'Gardée ✓':'Garder'}</button>`}</div></article>`}
+function renderRecs(){const out=$('rec-out');
+  if(!S.recettes){out.innerHTML='<div class="empty">Pas encore de recettes&nbsp;: le robot les prépare jeudi matin.</div>';return}
+  const t=+$('f-t').value,m=$('f-m').value,q=$('f-q').value.trim().toLowerCase();
+  const l=S.recettes.recettes.map((r,i)=>[r,i]).filter(([r])=>(!r.temps||r.temps<=t)
+    &&(!m||(r.ingredients||[]).some(x=>x.action&&x.magasin===m))
+    &&(!q||JSON.stringify(r).toLowerCase().includes(q)));
+  $('rec-info').textContent=`${l.length} recette${l.length>1?'s':''} sur ${S.recettes.recettes.length} · préparées le ${new Date(S.recettes.maj).toLocaleDateString('fr-CH',{weekday:'long',day:'numeric',month:'long'})}`;
+  out.innerHTML=l.length?l.map(([r,i])=>card(r,'r'+i,false)).join(''):'<div class="empty">Aucune recette ne correspond à ces filtres.</div>'}
+for(const id of['f-t','f-m','f-q'])$(id).addEventListener('input',renderRecs);
+const pick=k=>k[0]==='r'?S.recettes.recettes[+k.slice(1)]:S.favs[+k.slice(1)];
+function onClick(e){const s=e.target.closest('[data-shop]'),f=e.target.closest('[data-fav]'),u=e.target.closest('[data-unfav]');
+  if(s){const r=pick(s.dataset.shop);S.courses=S.courses.concat((r.ingredients||[]).map(x=>({id:Math.random().toString(36).slice(2,9),texte:((x.quantite||'')+' '+(x.nom||'')).trim(),magasin:x.action&&x.magasin?x.magasin:'',coche:false})));store.set('courses',S.courses);renderShop();s.textContent='Ajouté ✓'}
+  if(f){const r=pick(f.dataset.fav);if(!S.favs.some(x=>x.titre===r.titre)){S.favs=[r,...S.favs];store.set('favoris',S.favs);renderFavs()}f.textContent='Gardée ✓'}
+  if(u){S.favs.splice(+u.dataset.unfav.slice(1),1);store.set('favoris',S.favs);renderFavs();renderRecs()}}
+$('rec-out').addEventListener('click',onClick);$('fav-out').addEventListener('click',onClick);
+function renderFavs(){$('fav-out').innerHTML=S.favs.length?S.favs.map((r,k)=>card(r,'f'+k,true)).join(''):'<div class="empty">Pas encore de favoris.</div>'}
+
+/* actions */
+function renderActions(){const st=$('status'),it=S.actions?S.actions.items:[];
+  if(!it.length){st.textContent='Pas encore d\'actions';st.className='status old';$('act-out').innerHTML='<div class="empty">Le robot ira les chercher jeudi matin.</div>';return}
+  const fins=it.map(i=>i.fin).filter(Boolean).sort(),fin=fins.length?fins[Math.floor(fins.length/2)]:'',old=fin&&fin<today();
+  st.className='status'+(old?' old':'');
+  st.textContent=old?'Actions expirées — nouvelles actions jeudi matin':`${it.length} produits en action`+(fin?` · jusqu'au ${fmtD(fin)}`:'');
+  $('act-out').innerHTML=`<p class="meta">Mis à jour le ${new Date(S.actions.maj).toLocaleString('fr-CH',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}</p>`+['Coop','Migros'].map(m=>{const l=it.filter(x=>x.magasin===m);if(!l.length)return'';
+    return `<div class="store"><h3>${m}</h3><span class="meta">${l.length} produits</span></div><div class="scroll"><table class="stack"><thead><tr><th>Produit</th><th>Prix</th><th>Avant</th><th>Rabais</th><th>Jusqu'au</th></tr></thead><tbody>${
+      l.map(x=>`<tr><td data-l="Produit">${esc(x.produit)}</td><td class="n" data-l="Prix">${esc(x.prix)}</td><td class="n" data-l="Avant">${esc(x.ancien)}</td><td class="n" data-l="Rabais">${x.rabais!=null?esc(x.rabais)+' %':''}</td><td class="n" data-l="Jusqu'au">${esc(fmtD(x.fin))}</td></tr>`).join('')}</tbody></table></div>`}).join('')}
+
+/* goûts */
+function renderGouts(){const g=S.gouts||{personnes:[]};
+  $('people').innerHTML=g.personnes.map(p=>`<div class="rc"><h3>${esc(p.nom)}</h3><div class="chips">${(p.exclus||[]).length?p.exclus.map(x=>`<span class="chip">${esc(x)}</span>`).join(''):'<span class="meta">Rien pour l\'instant.</span>'}</div></div>`).join('');
+  $('consignes').textContent=g.consignes?'Autres consignes : '+g.consignes:''}
+
+/* courses */
+function renderShop(){const l=S.courses,out=$('shop-out');
+  if(!l.length){out.innerHTML='<div class="empty">La liste est vide.</div>';return}
+  out.innerHTML=[['Coop','Coop (en action)'],['Migros','Migros (en action)'],['','Le reste']].map(([m,t])=>{const g=l.filter(x=>(x.magasin||'')===m);if(!g.length)return'';
+    return `<div class="shop"><h3>${t}</h3>${g.map(x=>`<label class="item${x.coche?' done':''}"><input type="checkbox" data-ck="${esc(x.id)}"${x.coche?' checked':''}><span>${esc(x.texte)}</span></label>`).join('')}</div>`}).join('')}
+$('shop-out').addEventListener('change',e=>{const c=e.target.closest('[data-ck]');if(!c)return;S.courses=S.courses.map(x=>x.id===c.dataset.ck?{...x,coche:c.checked}:x);store.set('courses',S.courses);renderShop()});
+$('f-shop').addEventListener('submit',e=>{e.preventDefault();const t=$('s-t').value.trim();if(!t)return;S.courses=S.courses.concat({id:Math.random().toString(36).slice(2,9),texte:t,magasin:$('s-m').value,coche:false});store.set('courses',S.courses);$('s-t').value='';renderShop()});
+$('b-clear').addEventListener('click',()=>{S.courses=S.courses.filter(x=>!x.coche);store.set('courses',S.courses);renderShop()});
+$('b-send').addEventListener('click',async()=>{const l=S.courses.filter(x=>!x.coche);
+  const txt='Courses\n\n'+['Coop','Migros',''].map(m=>{const g=l.filter(x=>(x.magasin||'')===m);return g.length?(m||'Le reste')+' :\n'+g.map(x=>'- '+x.texte).join('\n'):''}).filter(Boolean).join('\n\n');
+  try{if(navigator.share){await navigator.share({text:txt});return}await navigator.clipboard.writeText(txt);$('shop-msg').textContent='Liste copiée.'}catch{}});
+
+/* chargement des données */
+const charger=f=>fetch(f+'?v='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+Promise.all([charger('actions.json'),charger('recettes.json'),charger('gouts.json')]).then(([a,r,g])=>{
+  S.actions=a;S.recettes=r&&Array.isArray(r.recettes)?r:null;S.gouts=g;
+  renderActions();renderRecs();renderGouts()});
+renderShop();renderFavs();
+}
+</script>
+</body>
+</html>
