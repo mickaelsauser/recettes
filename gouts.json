@@ -1,7 +1,7 @@
 {
  "personnes": [
   { "nom": "Mickaël", "exclus": [] },
-  { "nom": "Ma femme", "exclus": [] }
+  { "nom": "Lara", "exclus": ["olives", "cornichons", "petits pois", "fenouil", "épinards", "brocolis"] }
  ],
  "consignes": ""
 }
