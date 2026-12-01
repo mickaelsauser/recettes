@@ -1,0 +1,72 @@
+name: Mise à jour et publication
+
+on:
+  schedule:
+    - cron: "17 5 * * 4"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: recettes
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Que faut-il faire ?
+        id: choix
+        run: |
+          if [ "${{ github.event_name }}" != "push" ]; then
+            echo "mode=tout" >> "$GITHUB_OUTPUT"
+          elif git diff --name-only HEAD~1 HEAD | grep -q '^gouts.json$'; then
+            echo "mode=recettes" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=rien" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.choix.outputs.mode != 'rien'
+        with:
+          python-version: "3.12"
+
+      - name: Chercher les actions et créer les recettes
+        if: steps.choix.outputs.mode != 'rien'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHOPIC_API_KEY }}
+        run: |
+          pip install anthropic requests beautifulsoup4
+          if [ "${{ steps.choix.outputs.mode }}" = "recettes" ]; then
+            python scripts/mise_a_jour.py recettes
+          else
+            python scripts/mise_a_jour.py
+          fi
+
+      - name: Enregistrer dans le dépôt
+        if: steps.choix.outputs.mode != 'rien'
+        run: |
+          git config user.name "robot-recettes"
+          git config user.email "robot-recettes@users.noreply.github.com"
+          git add actions.json recettes.json
+          git diff --cached --quiet || git commit -m "Actions et recettes du $(date +%d.%m.%Y)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploiement
+        uses: actions/deploy-pages@v4
