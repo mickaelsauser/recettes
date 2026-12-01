@@ -62,7 +62,7 @@ jobs:
           git config user.email "robot-recettes@users.noreply.github.com"
           git add actions.json recettes.json
           git diff --cached --quiet || git commit -m "Actions et recettes du $(date +%d.%m.%Y)"
-          git push
+          git pull --rebase origin main
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
