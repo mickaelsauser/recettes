@@ -33,22 +33,36 @@ client = anthropic.Anthropic()
 
 
 def demander(modele: str, consigne: str, schema: dict, max_tokens: int = 8000) -> dict:
-    """Demande à Claude de remplir un formulaire (outil) : la réponse est toujours un JSON valide."""
+    """Demande à Claude de remplir un formulaire (outil) : la réponse est un JSON structuré."""
     outil = {"name": "enregistrer", "description": "Enregistre le résultat.", "input_schema": schema}
+    choix = {"type": "tool", "name": "enregistrer"}
     derniere_erreur = None
-    for essai in range(3):
+    for essai in range(4):
         try:
             rep = client.messages.create(
                 model=modele,
                 max_tokens=max_tokens,
                 tools=[outil],
-                tool_choice={"type": "tool", "name": "enregistrer"},
-                messages=[{"role": "user", "content": consigne}],
+                tool_choice=choix,
+                messages=[{"role": "user", "content": consigne + "\n\nTu DOIS répondre en appelant l'outil « enregistrer »."}],
             )
             for bloc in rep.content:
                 if bloc.type == "tool_use":
                     return bloc.input
+            texte = "".join(getattr(b, "text", "") for b in rep.content)
+            debut, fin = texte.find("{"), texte.rfind("}")
+            if debut != -1 and fin > debut:
+                try:
+                    return json.loads(texte[debut : fin + 1])
+                except json.JSONDecodeError:
+                    pass
             derniere_erreur = f"pas de réponse structurée (stop_reason={rep.stop_reason})"
+        except anthropic.BadRequestError as e:
+            derniere_erreur = e
+            if "tool_choice" in str(e) and choix["type"] != "auto":
+                # certains modèles refusent d'être forcés : on les laisse choisir l'outil eux-mêmes
+                choix = {"type": "auto"}
+                continue
         except anthropic.APIError as e:
             derniere_erreur = e
         print(f"  essai {essai + 1} raté : {derniere_erreur}")
