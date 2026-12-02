@@ -110,8 +110,9 @@ SCHEMA_RECETTES = {
                     },
                     "etapes": {"type": "array", "items": TEXTE},
                     "astuce": TEXTE,
+                    "prix_estime": {"type": "number"},
                 },
-                "required": ["titre", "temps", "ingredients", "etapes"],
+                "required": ["titre", "temps", "ingredients", "etapes", "prix_estime"],
             },
         }
     },
@@ -187,14 +188,17 @@ def creer_recettes(actions: list[dict], gouts: dict) -> list[dict]:
         f"""Tu es un cuisinier de Suisse romande. Propose {NB_RECETTES} recettes de plats principaux variés pour 2 personnes, en français.
 Règles :
 - Chaque recette utilise au moins un produit de la liste des actions ci-dessous, idéalement deux ou trois.
-- N'utilise JAMAIS ces aliments, ni rien qui en contient : {", ".join(exclus) if exclus else "(aucun)"}.
+- Respecte strictement les exceptions notées entre parenthèses (ex. « poisson (sauf le thon…) » : le thon reste permis).
+- N'utilise JAMAIS ces aliments, ni rien qui en contient (sauces, jus, zestes et garnitures compris) : {", ".join(exclus) if exclus else "(aucun)"}.
 - Consignes du foyer : {gouts.get("consignes") or "(aucune)"}
 - Mélange des plats rapides (20 min), des plats de semaine (30-45 min) et un ou deux plats de week-end.
 - Varie les protéines et utilise des produits Coop ET Migros.
 - Les autres ingrédients doivent être faciles à trouver chez Coop ou Migros. Quantités pour 2 personnes, unités métriques.
 - Pour chaque ingrédient qui vient de la liste des actions, mets "action": true avec son "magasin" et son "prix".
 Actions disponibles (JSON) : {json.dumps(liste, ensure_ascii=False)}
-Enregistre les recettes avec l'outil ("resume" = une phrase, "temps" en minutes, "difficulte" = facile ou moyen, "astuce" = une astuce courte).""",
+Enregistre les recettes avec l'outil ("resume" = une phrase, "temps" en minutes, "difficulte" = facile ou moyen, "astuce" = une astuce courte,
+"prix_estime" = coût total estimé du plat en CHF pour 2 personnes : prix d'action pour les produits en action,
+prix courant Coop/Migros pour le reste, au prorata de la quantité utilisée ; arrondi à 0.50 près).""",
         SCHEMA_RECETTES,
         max_tokens=16000,
     )

@@ -1,7 +1,28 @@
 {
  "personnes": [
-  { "nom": "Mickaël", "exclus": [] },
-  { "nom": "Lara", "exclus": ["olives", "cornichons", "petits pois", "fenouil", "épinards", "brocolis"] }
+  {
+   "nom": "Mickaël",
+   "exclus": []
+  },
+  {
+   "nom": "Lara",
+   "exclus": [
+    "olives",
+    "cornichons",
+    "petits pois",
+    "fenouil",
+    "épinards",
+    "brocolis",
+    "citron",
+    "poisson (sauf le thon et les sticks de poisson)",
+    "café",
+    "fruits de mer",
+    "agrumes, même en sauce (ex. canard à l'orange)",
+    "rhubarbe",
+    "choux de Bruxelles",
+    "marrons chauds"
+   ]
+  }
  ],
  "consignes": ""
 }
