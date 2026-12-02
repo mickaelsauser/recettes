@@ -1,221 +1,39 @@
 {
- "maj": "2026-12-02T10:09+00:00",
+ "maj": "2026-12-02T18:26+00:00",
  "recettes": [
   {
-   "titre": "Saumon rôti à la moutarde, pommes de terre grenaille et haricots verts",
-   "temps": 35,
-   "difficulte": "facile",
-   "resume": "Filets de saumon nappés de moutarde et de miel, servis avec des petites pommes de terre rôties et des haricots verts croquants.",
-   "ingredients": [
-    {
-     "nom": "Migros Lachsfilets mit Haut 500 g",
-     "quantite": "2 filets (env. 250 g)",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "8.80"
-    },
-    {
-     "nom": "Baby-Kartoffeln Celtiane",
-     "quantite": "400 g",
-     "action": true,
-     "magasin": "Coop",
-     "prix": "3.60"
-    },
-    {
-     "nom": "Haricots 500 g",
-     "quantite": "300 g",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "2.20"
-    },
-    {
-     "nom": "Moutarde à l'ancienne",
-     "quantite": "2 c. à soupe",
-     "action": false
-    },
-    {
-     "nom": "Miel",
-     "quantite": "1 c. à café",
-     "action": false
-    },
-    {
-     "nom": "Huile de colza",
-     "quantite": "2 c. à soupe",
-     "action": false
-    },
-    {
-     "nom": "Citron",
-     "quantite": "1/2",
-     "action": false
-    },
-    {
-     "nom": "Sel, poivre",
-     "quantite": "1 pincée",
-     "action": false
-    }
-   ],
-   "etapes": [
-    "Préchauffer le four à 200 °C. Couper les pommes de terre en deux, les mélanger avec 1 c. à soupe d'huile, du sel et du poivre, puis les enfourner 25 minutes sur une plaque.",
-    "Mélanger la moutarde et le miel. Napper la chair des filets de saumon.",
-    "Après 12 minutes de cuisson des pommes de terre, déposer le saumon sur la plaque et poursuivre 10 à 12 minutes.",
-    "Cuire les haricots 8 minutes à l'eau bouillante salée, égoutter et les passer à la poêle avec un peu d'huile.",
-    "Servir le saumon avec un filet de jus de citron."
-   ],
-   "astuce": "Le saumon est cuit quand la chair se détache légèrement : ne le laissez pas sécher."
-  },
-  {
-   "titre": "Spaghetti aux crevettes, tomates cerises et citron",
+   "titre": "Spaghetti bolognese express au grana",
    "temps": 20,
    "difficulte": "facile",
-   "resume": "Un plat de pâtes rapide et frais avec des crevettes poêlées à l'ail et au citron.",
+   "resume": "Des spaghetti à la sauce bolognese relevée d'un oignon et d'un trait de vin rouge, avec une salade de doucette.",
    "ingredients": [
     {
-     "nom": "Spaghetti Rummo No.3 4x 500 g",
+     "nom": "Sauce Bolognese Rummo",
+     "quantite": "1 bocal (340 g)",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "8.70 (3x 340 g)"
+    },
+    {
+     "nom": "Spaghetti Rummo No.3",
      "quantite": "200 g",
      "action": true,
      "magasin": "Coop",
-     "prix": "7.50"
+     "prix": "7.50 (4x 500 g)"
     },
     {
-     "nom": "Crevettes roses crues décortiquées 750 g",
-     "quantite": "250 g",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "4.45"
-    },
-    {
-     "nom": "Cherrytomaten am Zweig 500 g",
-     "quantite": "250 g",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "2.50"
-    },
-    {
-     "nom": "Zitronensaft 1 L",
-     "quantite": "2 c. à soupe",
+     "nom": "Grana Padano DOP",
+     "quantite": "30 g",
      "action": true,
      "magasin": "Coop",
-     "prix": "2.60"
+     "prix": "6.45 (env. 350 g)"
     },
     {
-     "nom": "Ail",
-     "quantite": "2 gousses",
-     "action": false
-    },
-    {
-     "nom": "Beurre",
-     "quantite": "20 g",
-     "action": false
-    },
-    {
-     "nom": "Persil frais",
-     "quantite": "1/2 bouquet",
-     "action": false
-    },
-    {
-     "nom": "Piment en flocons",
-     "quantite": "1 pincée",
-     "action": false
-    }
-   ],
-   "etapes": [
-    "Cuire les spaghetti al dente dans de l'eau salée. Garder un demi-verre d'eau de cuisson.",
-    "Faire fondre le beurre dans une poêle, ajouter l'ail émincé et les tomates coupées en deux, cuire 4 minutes.",
-    "Ajouter les crevettes et le piment, cuire 3 minutes jusqu'à ce qu'elles soient roses.",
-    "Mélanger les pâtes à la poêle avec le jus de citron et un peu d'eau de cuisson.",
-    "Parsemer de persil ciselé et servir aussitôt."
-   ],
-   "astuce": "Décongelez les crevettes au frigo la veille pour qu'elles ne rendent pas d'eau."
-  },
-  {
-   "titre": "Cordon bleu Appenzeller, rösti croustillants et salade de mâche",
-   "temps": 30,
-   "difficulte": "facile",
-   "resume": "Le classique suisse : cordon bleu doré, rösti croustillants et mâche à la vinaigrette moutardée.",
-   "ingredients": [
-    {
-     "nom": "Appenzeller Cordon bleu",
-     "quantite": "2 pièces",
-     "action": true,
-     "magasin": "Coop",
-     "prix": "5.75"
-    },
-    {
-     "nom": "Rösti prêts à cuire 3x 500 g",
-     "quantite": "500 g",
-     "action": true,
-     "magasin": "Coop",
-     "prix": "5.00"
-    },
-    {
-     "nom": "Nüsslisalat",
-     "quantite": "1 sachet",
+     "nom": "Nüsslisalat (doucette)",
+     "quantite": "100 g",
      "action": true,
      "magasin": "Coop",
      "prix": "2.75"
-    },
-    {
-     "nom": "Beurre à rôtir",
-     "quantite": "30 g",
-     "action": false
-    },
-    {
-     "nom": "Vinaigre de vin",
-     "quantite": "1 c. à soupe",
-     "action": false
-    },
-    {
-     "nom": "Moutarde",
-     "quantite": "1 c. à café",
-     "action": false
-    },
-    {
-     "nom": "Huile de colza",
-     "quantite": "2 c. à soupe",
-     "action": false
-    }
-   ],
-   "etapes": [
-    "Faire chauffer le beurre à rôtir dans une poêle antiadhésive et y étaler les rösti en galette. Cuire 12 minutes de chaque côté à feu moyen.",
-    "Cuire les cordons bleus à la poêle ou au four selon l'emballage, en général 12 à 15 minutes à 200 °C.",
-    "Préparer la vinaigrette avec le vinaigre, la moutarde, l'huile, du sel et du poivre.",
-    "Mélanger la mâche avec la vinaigrette juste avant de servir."
-   ],
-   "astuce": "Laissez reposer le cordon bleu 2 minutes avant de le couper pour que le fromage ne coule pas partout."
-  },
-  {
-   "titre": "Émincé de poulet aux champignons et crème, nouilles au beurre",
-   "temps": 30,
-   "difficulte": "facile",
-   "resume": "Un émincé de poulet onctueux aux champignons bruns, servi avec des nouilles ou des rigatoni.",
-   "ingredients": [
-    {
-     "nom": "Optigal Pouletgeschnetzeltes 100 g",
-     "quantite": "300 g",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "2.25"
-    },
-    {
-     "nom": "Alle frischen Migros Bio Pilze (Champignons braun 250 g)",
-     "quantite": "250 g",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "3.16"
-    },
-    {
-     "nom": "Valflora Kaffeerahm 500 ml",
-     "quantite": "150 ml",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "1.79"
-    },
-    {
-     "nom": "Rigatoni Rummo No.51 4x 500 g",
-     "quantite": "200 g",
-     "action": true,
-     "magasin": "Coop",
-     "prix": "7.50"
     },
     {
      "nom": "Oignon",
@@ -223,68 +41,173 @@
      "action": false
     },
     {
-     "nom": "Farine",
-     "quantite": "1 c. à café",
+     "nom": "Huile d'olive",
+     "quantite": "1 c. à soupe",
      "action": false
     },
     {
-     "nom": "Bouillon de volaille",
-     "quantite": "100 ml",
-     "action": false
-    },
-    {
-     "nom": "Beurre",
-     "quantite": "20 g",
-     "action": false
-    },
-    {
-     "nom": "Persil",
-     "quantite": "quelques brins",
+     "nom": "Vinaigre balsamique",
+     "quantite": "1 c. à soupe",
      "action": false
     }
    ],
    "etapes": [
-    "Cuire les rigatoni al dente dans de l'eau salée.",
-    "Saisir le poulet dans le beurre bien chaud 4 à 5 minutes, saler, poivrer, réserver.",
-    "Dans la même poêle, faire revenir l'oignon émincé puis les champignons en lamelles 5 minutes.",
-    "Saupoudrer de farine, mouiller avec le bouillon et la crème, laisser réduire 5 minutes.",
-    "Remettre le poulet dans la sauce, réchauffer 2 minutes et servir sur les pâtes avec du persil."
+    "Cuire les spaghetti dans l'eau bouillante salée selon le temps indiqué.",
+    "Faire revenir l'oignon haché dans l'huile d'olive 3 minutes, ajouter la sauce bolognese et chauffer doucement 8 minutes.",
+    "Assaisonner la doucette avec huile et vinaigre balsamique.",
+    "Mélanger les pâtes égouttées à la sauce, servir avec le grana râpé et la salade."
    ],
-   "astuce": "Ne lavez pas les champignons à grande eau : essuyez-les avec un linge humide."
+   "astuce": "Garde une louche d'eau de cuisson pour lier la sauce aux pâtes.",
+   "prix_estime": 6.5
   },
   {
-   "titre": "Gratin de gnocchi au jambon et au Gruyère",
-   "temps": 35,
+   "titre": "Cordon bleu de poulet, rösti et doucette",
+   "temps": 30,
    "difficulte": "facile",
-   "resume": "Des gnocchi gratinés avec du jambon fermier, de la crème et du Gruyère fondant.",
+   "resume": "Un grand classique suisse : cordons bleus dorés au four, rösti croustillants et salade fraîche.",
    "ingredients": [
     {
-     "nom": "Gnocchi di Patate 3 x 500 g",
+     "nom": "Cordons bleus de poulet Migros",
+     "quantite": "2 pièces (env. 250 g)",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "1.80 / 100 g"
+    },
+    {
+     "nom": "Rösti prêts à cuire",
      "quantite": "500 g",
      "action": true,
      "magasin": "Coop",
-     "prix": "11.55"
+     "prix": "5.00 (3x 500 g)"
     },
     {
-     "nom": "Le Gruyère AOP surchoix env. 2x 280 g (560 g)",
-     "quantite": "100 g râpé",
+     "nom": "Nüsslisalat (doucette)",
+     "quantite": "100 g",
      "action": true,
      "magasin": "Coop",
-     "prix": "10.05"
+     "prix": "2.75"
     },
     {
-     "nom": "Jambon fermier Naturafarm 2x 130 g",
-     "quantite": "130 g",
-     "action": true,
-     "magasin": "Coop",
-     "prix": "8.95"
+     "nom": "Beurre ou huile de colza",
+     "quantite": "2 c. à soupe",
+     "action": false
     },
     {
-     "nom": "Valflora Saurer Halbrahm 200 ml",
-     "quantite": "200 ml",
+     "nom": "Vinaigre de cidre",
+     "quantite": "1 c. à soupe",
+     "action": false
+    },
+    {
+     "nom": "Huile de colza (salade)",
+     "quantite": "2 c. à soupe",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Préchauffer le four à 200 °C.",
+    "Cuire les cordons bleus sur une plaque 20 à 25 minutes en les retournant à mi-cuisson.",
+    "Dorer les rösti à la poêle dans le beurre 12 à 15 minutes à feu moyen.",
+    "Assaisonner la doucette avec vinaigre, huile, sel et poivre, puis servir ensemble."
+   ],
+   "astuce": "Presse les rösti avec une spatule pour obtenir une belle croûte dorée.",
+   "prix_estime": 9.5
+  },
+  {
+   "titre": "Émincé de dinde aux champignons et crème",
+   "temps": 25,
+   "difficulte": "facile",
+   "resume": "Des lanières de dinde sautées avec des champignons bruns dans une sauce crémeuse au thym, servies avec du riz.",
+   "ingredients": [
+    {
+     "nom": "Migros Fondue Chinoise Truten (dinde)",
+     "quantite": "300 g",
      "action": true,
      "magasin": "Migros",
-     "prix": "1.45"
+     "prix": "9.– (400 g)"
+    },
+    {
+     "nom": "Champignons bruns Migros Bio",
+     "quantite": "250 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "3.16"
+    },
+    {
+     "nom": "Valflora Saurer Halbrahm",
+     "quantite": "100 ml",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "1.45 (200 ml)"
+    },
+    {
+     "nom": "Riz long grain",
+     "quantite": "150 g",
+     "action": false
+    },
+    {
+     "nom": "Échalote",
+     "quantite": "1",
+     "action": false
+    },
+    {
+     "nom": "Thym",
+     "quantite": "1 branche",
+     "action": false
+    },
+    {
+     "nom": "Huile de colza",
+     "quantite": "1 c. à soupe",
+     "action": false
+    },
+    {
+     "nom": "Bouillon de légumes",
+     "quantite": "100 ml",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Cuire le riz dans l'eau salée.",
+    "Saisir la dinde dans l'huile bien chaude 3 minutes, puis la réserver.",
+    "Faire revenir l'échalote et les champignons émincés 5 minutes.",
+    "Ajouter le bouillon, le thym et la crème, réduire 3 minutes, remettre la dinde et assaisonner.",
+    "Servir sur le riz."
+   ],
+   "astuce": "Ne mets pas les champignons en une seule fois dans la poêle : ils doivent dorer, pas bouillir.",
+   "prix_estime": 12.5
+  },
+  {
+   "titre": "Gratin de gnocchi au lard et au gruyère",
+   "temps": 35,
+   "difficulte": "facile",
+   "resume": "Des gnocchi gratinés à la crème, aux lardons et au gruyère, un vrai plat réconfort.",
+   "ingredients": [
+    {
+     "nom": "Gnocchi di Patate",
+     "quantite": "500 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "11.55 (3x 500 g)"
+    },
+    {
+     "nom": "Le Gruyère AOP surchoix",
+     "quantite": "100 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "10.05 (env. 560 g)"
+    },
+    {
+     "nom": "Lard en dés Naturafarm",
+     "quantite": "80 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "12.40 (env. 480 g)"
+    },
+    {
+     "nom": "Valflora Kaffeerahm",
+     "quantite": "150 ml",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "1.79 (500 ml)"
     },
     {
      "nom": "Oignon",
@@ -297,87 +220,33 @@
      "action": false
     },
     {
-     "nom": "Beurre",
+     "nom": "Beurre pour le plat",
      "quantite": "10 g",
      "action": false
     }
    ],
    "etapes": [
-    "Préchauffer le four à 220 °C et beurrer un plat à gratin.",
-    "Plonger les gnocchi dans l'eau bouillante salée jusqu'à ce qu'ils remontent, égoutter.",
-    "Faire revenir l'oignon émincé 3 minutes, ajouter le jambon coupé en lanières.",
-    "Mélanger gnocchi, jambon, oignon, demi-crème, muscade, sel et poivre dans le plat.",
-    "Couvrir de Gruyère râpé et gratiner 15 minutes."
+    "Préchauffer le four à 200 °C et beurrer un plat à gratin.",
+    "Faire revenir les lardons et l'oignon émincé 4 minutes.",
+    "Plonger les gnocchi 2 minutes dans l'eau bouillante, égoutter et mettre dans le plat.",
+    "Ajouter lardons, crème, muscade, poivre et la moitié du gruyère râpé, mélanger.",
+    "Parsemer du reste de fromage et gratiner 15 à 18 minutes."
    ],
-   "astuce": "Servez avec une salade verte pour équilibrer le côté riche."
+   "astuce": "Pas besoin de saler beaucoup : le lard et le gruyère sont déjà salés.",
+   "prix_estime": 9.5
   },
   {
-   "titre": "Curry jaune thaï à la dinde et au riz",
-   "temps": 25,
+   "titre": "Saucisses de veau St-Gall, pommes de terre rôties et haricots",
+   "temps": 35,
    "difficulte": "facile",
-   "resume": "Un curry parfumé et doux avec de fines lamelles de dinde et du lait de coco.",
+   "resume": "Saucisses de veau dorées à la poêle avec des pommes de terre grenaille rôties et des haricots verts, sauce à l'oignon.",
    "ingredients": [
     {
-     "nom": "Migros Fondue Chinoise Truten 400 g",
-     "quantite": "400 g",
+     "nom": "St. Galler Saucisses de veau",
+     "quantite": "1 paquet (2 pièces, 280 g)",
      "action": true,
-     "magasin": "Migros",
-     "prix": "9.–"
-    },
-    {
-     "nom": "Tiger Kitchen Bio Thai Style Yellow Curry 113 g",
-     "quantite": "1 sachet (113 g)",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "2.50"
-    },
-    {
-     "nom": "Lait de coco",
-     "quantite": "200 ml",
-     "action": false
-    },
-    {
-     "nom": "Riz basmati",
-     "quantite": "150 g",
-     "action": false
-    },
-    {
-     "nom": "Poivron rouge",
-     "quantite": "1",
-     "action": false
-    },
-    {
-     "nom": "Courgette",
-     "quantite": "1",
-     "action": false
-    },
-    {
-     "nom": "Huile de colza",
-     "quantite": "1 c. à soupe",
-     "action": false
-    }
-   ],
-   "etapes": [
-    "Cuire le riz selon les instructions du paquet.",
-    "Couper le poivron et la courgette en dés. Les faire revenir 5 minutes dans l'huile.",
-    "Ajouter les lamelles de dinde et cuire 3 minutes.",
-    "Verser la pâte de curry et le lait de coco, laisser mijoter 8 minutes.",
-    "Servir sur le riz."
-   ],
-   "astuce": "Ajoutez un trait de jus de citron vert à la fin pour réveiller les saveurs."
-  },
-  {
-   "titre": "Gigot d'agneau rôti aux herbes, pommes de terre grenaille et haricots",
-   "temps": 90,
-   "difficulte": "moyen",
-   "resume": "Un rôti de week-end tendre et parfumé à l'ail, au romarin et au thym.",
-   "ingredients": [
-    {
-     "nom": "Gigot d'agneau Migros 100 g",
-     "quantite": "600 g",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "4.35"
+     "magasin": "Coop",
+     "prix": "9.95 (3x 280 g)"
     },
     {
      "nom": "Baby-Kartoffeln Celtiane",
@@ -387,11 +256,128 @@
      "prix": "3.60"
     },
     {
-     "nom": "Haricots 500 g",
+     "nom": "Haricots Migros",
      "quantite": "300 g",
      "action": true,
      "magasin": "Migros",
-     "prix": "2.20"
+     "prix": "2.20 (500 g)"
+    },
+    {
+     "nom": "Oignons",
+     "quantite": "2",
+     "action": false
+    },
+    {
+     "nom": "Bouillon de bœuf",
+     "quantite": "200 ml",
+     "action": false
+    },
+    {
+     "nom": "Farine",
+     "quantite": "1 c. à café",
+     "action": false
+    },
+    {
+     "nom": "Huile de colza",
+     "quantite": "2 c. à soupe",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Préchauffer le four à 220 °C. Couper les pommes de terre en deux, les huiler, saler et rôtir 25 minutes.",
+    "Cuire les haricots 8 à 10 minutes à l'eau salée.",
+    "Dorer les saucisses 8 minutes à la poêle, les réserver.",
+    "Faire fondre les oignons émincés, saupoudrer de farine, mouiller avec le bouillon et laisser épaissir 5 minutes.",
+    "Servir les saucisses nappées de sauce avec pommes de terre et haricots."
+   ],
+   "astuce": "Pique les saucisses à peine, elles resteront juteuses.",
+   "prix_estime": 10.5
+  },
+  {
+   "titre": "Raclette maison, pommes de terre et viande des Grisons",
+   "temps": 40,
+   "difficulte": "facile",
+   "resume": "Un repas de week-end convivial : fromage à raclette fondu sur pommes de terre en robe des champs, avec viande séchée et tomates cerises.",
+   "ingredients": [
+    {
+     "nom": "Raclettekäse Scheiben Nature",
+     "quantite": "400 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "21.95 (3x 440 g)"
+    },
+    {
+     "nom": "Baby-Kartoffeln Celtiane",
+     "quantite": "600 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "3.60"
+    },
+    {
+     "nom": "Viande séchée des Grisons bio IGP",
+     "quantite": "60 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "8.95 / 100 g"
+    },
+    {
+     "nom": "Cherrytomaten am Zweig",
+     "quantite": "150 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "2.50 (500 g)"
+    },
+    {
+     "nom": "Oignons grelots",
+     "quantite": "50 g",
+     "action": false
+    },
+    {
+     "nom": "Poivre du moulin",
+     "quantite": "selon goût",
+     "action": false
+    },
+    {
+     "nom": "Paprika doux",
+     "quantite": "1 pincée",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Cuire les pommes de terre 20 à 25 minutes à l'eau salée, les garder au chaud.",
+    "Disposer sur la table la viande séchée, les tomates et les oignons.",
+    "Faire fondre les tranches de fromage dans un poêlon à raclette ou sous le gril du four, en plusieurs tournées.",
+    "Napper les pommes de terre de fromage fondu, poivrer et saupoudrer de paprika."
+   ],
+   "astuce": "Pour un résultat plus aromatique, laisse le fromage à température ambiante 30 minutes avant.",
+   "prix_estime": 17.5
+  },
+  {
+   "titre": "Gigot d'agneau rôti à l'ail et au romarin",
+   "temps": 90,
+   "difficulte": "moyen",
+   "resume": "Un gigot d'agneau tendre rôti au four avec des pommes de terre grenaille et des haricots verts, idéal pour le dimanche.",
+   "ingredients": [
+    {
+     "nom": "Gigot d'agneau Migros",
+     "quantite": "400 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "4.35 / 100 g"
+    },
+    {
+     "nom": "Baby-Kartoffeln Celtiane",
+     "quantite": "500 g",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "3.60"
+    },
+    {
+     "nom": "Haricots Migros",
+     "quantite": "300 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "2.20 (500 g)"
     },
     {
      "nom": "Ail",
@@ -399,73 +385,62 @@
      "action": false
     },
     {
-     "nom": "Romarin et thym frais",
-     "quantite": "4 brins",
+     "nom": "Romarin",
+     "quantite": "2 branches",
      "action": false
     },
     {
-     "nom": "Huile de colza",
+     "nom": "Huile d'olive",
      "quantite": "3 c. à soupe",
      "action": false
     },
     {
-     "nom": "Vin rouge",
+     "nom": "Vin blanc ou bouillon",
      "quantite": "100 ml",
      "action": false
     },
     {
-     "nom": "Sel, poivre",
-     "quantite": "1 pincée",
+     "nom": "Beurre",
+     "quantite": "15 g",
      "action": false
     }
    ],
    "etapes": [
-    "Sortir le gigot 30 minutes avant la cuisson. Préchauffer le four à 180 °C.",
-    "Piquer la viande avec l'ail en lamelles, la frotter d'huile, de sel, de poivre et d'herbes.",
-    "Placer le gigot dans un plat avec les pommes de terre entières, enfourner 50 à 60 minutes (65 °C à cœur pour rosé).",
-    "Cuire les haricots 8 minutes à l'eau salée et les égoutter.",
-    "Laisser reposer la viande 10 minutes sous alu. Déglacer le plat avec le vin rouge pour faire un jus.",
-    "Trancher et servir avec les légumes et le jus."
+    "Sortir la viande du frigo 30 minutes avant et préchauffer le four à 180 °C.",
+    "Piquer le gigot d'ail en lamelles, le frotter d'huile, de sel, de poivre et de romarin.",
+    "Saisir 2 minutes de chaque côté dans une cocotte, ajouter les pommes de terre et le vin ou le bouillon.",
+    "Rôtir 45 à 55 minutes selon la cuisson désirée, puis laisser reposer 10 minutes sous alu.",
+    "Cuire les haricots à l'eau salée 8 minutes, les passer au beurre et servir avec la viande tranchée."
    ],
-   "astuce": "Un thermomètre à viande garantit une cuisson parfaite sans stress."
+   "astuce": "Un thermomètre à cœur (55 °C pour rosé) évite de trop cuire l'agneau.",
+   "prix_estime": 24
   },
   {
-   "titre": "Papet vaudois au saucisson et poireaux",
-   "temps": 60,
-   "difficulte": "moyen",
-   "resume": "Le grand classique vaudois : poireaux fondants et pommes de terre mijotés avec un saucisson vaudois.",
+   "titre": "Entrecôte Black Angus, haricots au beurre et frites",
+   "temps": 25,
+   "difficulte": "facile",
+   "resume": "Une belle entrecôte saisie à la poêle, servie avec des frites dorées et des haricots croquants.",
    "ingredients": [
     {
-     "nom": "Saucisson vaudois de porc 1 pièce env. 400 g",
-     "quantite": "1 pièce (400 g)",
+     "nom": "Entrecôtes de bœuf Black Angus Migros",
+     "quantite": "2 x 180 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "3.95 / 100 g"
+    },
+    {
+     "nom": "McCain Frites 1-2-3",
+     "quantite": "300 g",
      "action": true,
      "magasin": "Coop",
-     "prix": "7.80"
+     "prix": "9.90"
     },
     {
-     "nom": "Poireaux",
-     "quantite": "600 g",
-     "action": false
-    },
-    {
-     "nom": "Pommes de terre farineuses",
-     "quantite": "500 g",
-     "action": false
-    },
-    {
-     "nom": "Oignon",
-     "quantite": "1",
-     "action": false
-    },
-    {
-     "nom": "Bouillon de légumes",
-     "quantite": "250 ml",
-     "action": false
-    },
-    {
-     "nom": "Vin blanc",
-     "quantite": "50 ml",
-     "action": false
+     "nom": "Haricots Migros",
+     "quantite": "300 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "2.20 (500 g)"
     },
     {
      "nom": "Beurre",
@@ -473,117 +448,52 @@
      "action": false
     },
     {
-     "nom": "Valflora Saurer Halbrahm 200 ml",
-     "quantite": "100 ml",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "1.45"
-    }
-   ],
-   "etapes": [
-    "Éplucher les pommes de terre et les couper en dés. Émincer les poireaux et l'oignon.",
-    "Faire fondre le beurre dans une cocotte, y faire suer l'oignon et les poireaux 10 minutes.",
-    "Mouiller avec le vin blanc et le bouillon, ajouter les pommes de terre et poser le saucisson dessus.",
-    "Couvrir et laisser mijoter 35 à 40 minutes, en écrasant légèrement les pommes de terre.",
-    "Retirer le saucisson, incorporer la demi-crème au papet, puis servir avec le saucisson tranché."
-   ],
-   "astuce": "Ne piquez pas le saucisson avant la cuisson pour qu'il reste juteux."
-  },
-  {
-   "titre": "Tortellini au prosciutto, crème et noix",
-   "temps": 20,
-   "difficulte": "facile",
-   "resume": "Des tortellini frais enrobés d'une crème légère, avec des noix concassées croquantes.",
-   "ingredients": [
-    {
-     "nom": "Garofalo Frische-Pasta gekühlt, Tortellini Prosciutto crudo 250 g",
-     "quantite": "2 sachets (500 g)",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "5.20"
-    },
-    {
-     "nom": "Valflora Kaffeerahm 500 ml",
-     "quantite": "150 ml",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "1.79"
-    },
-    {
-     "nom": "Extra Baumnüsse Grenoble 250 g",
-     "quantite": "40 g",
-     "action": true,
-     "magasin": "Migros",
-     "prix": "1.–"
-    },
-    {
-     "nom": "Grana Padano DOP 3/4 gras env. 350 g",
-     "quantite": "30 g râpé",
-     "action": true,
-     "magasin": "Coop",
-     "prix": "6.45"
-    },
-    {
      "nom": "Ail",
      "quantite": "1 gousse",
      "action": false
     },
     {
-     "nom": "Beurre",
-     "quantite": "10 g",
-     "action": false
-    },
-    {
-     "nom": "Poivre noir",
-     "quantite": "1 pincée",
+     "nom": "Thym",
+     "quantite": "2 branches",
      "action": false
     }
    ],
    "etapes": [
-    "Cuire les tortellini 3 minutes dans de l'eau bouillante salée.",
-    "Faire fondre le beurre, ajouter l'ail haché puis la crème, chauffer 3 minutes.",
-    "Concasser grossièrement les noix et les griller à sec à la poêle 2 minutes.",
-    "Mélanger les tortellini égouttés à la sauce, ajouter le Grana Padano et le poivre.",
-    "Servir parsemé de noix."
+    "Cuire les frites au four selon l'emballage.",
+    "Cuire les haricots 8 minutes à l'eau salée et égoutter.",
+    "Saisir les entrecôtes salées à feu vif 2 à 3 minutes par face, ajouter beurre, ail et thym et arroser.",
+    "Laisser reposer 4 minutes sous alu.",
+    "Passer les haricots au beurre et servir avec la viande et les frites."
    ],
-   "astuce": "Ne faites pas bouillir la crème trop fort pour éviter qu'elle ne tranche."
+   "astuce": "Sors la viande du frigo 20 minutes avant pour une cuisson uniforme.",
+   "prix_estime": 20
   },
   {
-   "titre": "Dorade royale au four, citron et tomates cerises",
-   "temps": 40,
-   "difficulte": "moyen",
-   "resume": "Deux dorades entières cuites au four avec des tomates cerises, du citron et des herbes.",
+   "titre": "Penne au thon, tomates et piment",
+   "temps": 20,
+   "difficulte": "facile",
+   "resume": "Des penne dans une sauce tomate au thon, ail et pointe de piment, prêtes en un clin d'œil.",
    "ingredients": [
     {
-     "nom": "Migros Dorade Royale 1 kg",
-     "quantite": "2 dorades (env. 600 g au total)",
+     "nom": "Migros Rosa Thon in Öl",
+     "quantite": "2 boîtes (310 g)",
      "action": true,
      "magasin": "Migros",
-     "prix": "15.95"
+     "prix": "5.80 (6 x 155 g)"
     },
     {
-     "nom": "Bio Cherry Datterino",
-     "quantite": "250 g",
+     "nom": "Naturaplan Bio Tomates hachées",
+     "quantite": "1 boîte (400 g)",
      "action": true,
      "magasin": "Coop",
-     "prix": "3.95"
+     "prix": "3.20 (3x 400 g)"
     },
     {
-     "nom": "Zitronensaft 1 L",
-     "quantite": "2 c. à soupe",
+     "nom": "Penne Rigate Rummo No.66",
+     "quantite": "200 g",
      "action": true,
      "magasin": "Coop",
-     "prix": "2.60"
-    },
-    {
-     "nom": "Pommes de terre à chair ferme",
-     "quantite": "400 g",
-     "action": false
-    },
-    {
-     "nom": "Thym et persil",
-     "quantite": "quelques brins",
-     "action": false
+     "prix": "7.50 (4x 500 g)"
     },
     {
      "nom": "Ail",
@@ -591,24 +501,147 @@
      "action": false
     },
     {
-     "nom": "Huile de colza",
-     "quantite": "3 c. à soupe",
+     "nom": "Piment en flocons",
+     "quantite": "1 pincée",
      "action": false
     },
     {
-     "nom": "Citron",
-     "quantite": "1",
+     "nom": "Persil",
+     "quantite": "quelques brins",
+     "action": false
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": "1 c. à soupe",
      "action": false
     }
    ],
    "etapes": [
-    "Préchauffer le four à 200 °C. Couper les pommes de terre en rondelles fines et les précuire 8 minutes à l'eau bouillante.",
-    "Les disposer dans un plat avec les tomates cerises, l'ail et 2 c. à soupe d'huile.",
-    "Saler les dorades à l'intérieur et à l'extérieur, farcir de thym, persil et rondelles de citron, puis les poser sur les légumes.",
-    "Arroser de jus de citron et du reste d'huile. Enfourner 25 minutes.",
-    "Servir directement dans le plat."
+    "Cuire les penne dans l'eau bouillante salée.",
+    "Faire revenir l'ail et le piment dans l'huile 1 minute.",
+    "Ajouter les tomates et laisser mijoter 8 minutes.",
+    "Incorporer le thon émietté et chauffer 2 minutes.",
+    "Mélanger aux pâtes et parsemer de persil."
    ],
-   "astuce": "Demandez au poissonnier de vider et d'écailler les dorades pour gagner du temps."
+   "astuce": "Utilise l'huile du thon pour faire revenir l'ail : elle est pleine de goût.",
+   "prix_estime": 5
+  },
+  {
+   "titre": "Tortellini au jambon cru, tomates cerises et mozzarella",
+   "temps": 20,
+   "difficulte": "facile",
+   "resume": "Des tortellini frais mijotés dans une sauce au basilic avec tomates cerises et mozzarella fondante.",
+   "ingredients": [
+    {
+     "nom": "Garofalo Tortellini Prosciutto crudo",
+     "quantite": "250 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "5.20"
+    },
+    {
+     "nom": "Rummo Sugo al Basilico",
+     "quantite": "1 bocal (340 g)",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "7.80 (3x 340 g)"
+    },
+    {
+     "nom": "Cherrytomaten am Zweig",
+     "quantite": "200 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "2.50 (500 g)"
+    },
+    {
+     "nom": "Alfredo Mozzarella Kugel",
+     "quantite": "1 boule (150 g)",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "1.20"
+    },
+    {
+     "nom": "Huile d'olive",
+     "quantite": "1 c. à soupe",
+     "action": false
+    },
+    {
+     "nom": "Basilic frais",
+     "quantite": "quelques feuilles",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Cuire les tortellini 3 minutes dans l'eau bouillante salée.",
+    "Poêler les tomates cerises coupées en deux dans l'huile 3 minutes.",
+    "Ajouter la sauce au basilic et chauffer 3 minutes.",
+    "Mélanger les tortellini égouttés à la sauce, ajouter la mozzarella en morceaux et le basilic."
+   ],
+   "astuce": "Ajoute la mozzarella hors du feu pour qu'elle reste fondante sans devenir filante.",
+   "prix_estime": 11
+  },
+  {
+   "titre": "Filet de porc aux pommes, sauce moutarde et purée",
+   "temps": 40,
+   "difficulte": "moyen",
+   "resume": "Des médaillons de filet de porc dorés avec des pommes poêlées, une sauce crémeuse à la moutarde et une purée maison.",
+   "ingredients": [
+    {
+     "nom": "Filet de sous-noix de porc IP-SUISSE",
+     "quantite": "350 g",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "1.55 / 100 g"
+    },
+    {
+     "nom": "Äpfel Jazz",
+     "quantite": "2 pommes (300 g)",
+     "action": true,
+     "magasin": "Coop",
+     "prix": "2.95 / kg"
+    },
+    {
+     "nom": "Valflora Saurer Halbrahm",
+     "quantite": "100 ml",
+     "action": true,
+     "magasin": "Migros",
+     "prix": "1.45 (200 ml)"
+    },
+    {
+     "nom": "Pommes de terre farineuses",
+     "quantite": "500 g",
+     "action": false
+    },
+    {
+     "nom": "Moutarde mi-forte",
+     "quantite": "1 c. à soupe",
+     "action": false
+    },
+    {
+     "nom": "Lait",
+     "quantite": "100 ml",
+     "action": false
+    },
+    {
+     "nom": "Beurre",
+     "quantite": "30 g",
+     "action": false
+    },
+    {
+     "nom": "Huile de colza",
+     "quantite": "1 c. à soupe",
+     "action": false
+    }
+   ],
+   "etapes": [
+    "Éplucher et cuire les pommes de terre 20 minutes à l'eau salée, puis les écraser avec lait chaud et 15 g de beurre.",
+    "Couper le filet en médaillons et les saisir 3 minutes par face dans l'huile, saler, poivrer, puis réserver.",
+    "Poêler les pommes en quartiers dans le reste de beurre 5 minutes.",
+    "Déglacer la poêle avec la crème et la moutarde, laisser réduire 2 minutes.",
+    "Servir les médaillons nappés de sauce avec les pommes et la purée."
+   ],
+   "astuce": "Laisse reposer la viande 3 minutes avant de servir pour garder son jus.",
+   "prix_estime": 10
   }
  ]
 }
