@@ -1,19 +1,10 @@
 {
- "maj": "2026-12-01T15:25+00:00",
+ "maj": "2026-12-02T10:09+00:00",
  "source": "aktionis.ch",
  "items": [
   {
    "magasin": "Coop",
-   "produit": "Moût de raisin de Romandie",
-   "original": "Moût de raisin de Romandie",
-   "prix": "2.95",
-   "ancien": "5.90",
-   "rabais": 50,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Toast XXL fromage fondu en tranches",
+   "produit": "Toast XXL fromage fondu (tranches)",
    "original": "Toast XXL Schmelzkäse Scheiben",
    "prix": "1.60",
    "ancien": "3.25",
@@ -22,7 +13,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Burger XXL fromage fondu en tranches",
+   "produit": "Burger XXL fromage fondu (tranches)",
    "original": "Burger XXL Schmelzkäse Scheiben",
    "prix": "1.60",
    "ancien": "3.25",
@@ -31,16 +22,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Betty Bossi pâte à Mailänderli au beurre 3x500 g",
-   "original": "Betty Bossi Butter Mailänderli-Teig 3x500g",
-   "prix": "6.90",
-   "ancien": "13.80",
-   "rabais": 50,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Landjäger Bell mini 4x25 g",
+   "produit": "Bell Mini Landjäger 4x25g",
    "original": "Bell Mini Landjäger 4x25g",
    "prix": "11.85",
    "ancien": "23.70",
@@ -49,7 +31,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Schüfeli Naturafarm Quick env. 820 g",
+   "produit": "Naturafarm Quick Schüfeli ca. 820g",
    "original": "Naturafarm Quick Schüfeli ca. 820g",
    "prix": "11.85",
    "ancien": "23.75",
@@ -58,7 +40,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Épaule de jambon Schinkli env. 850 g",
+   "produit": "Schinkli Schulter ca. 850g",
    "original": "Schinkli Schulter ca. 850g",
    "prix": "12.30",
    "ancien": "24.65",
@@ -67,7 +49,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Schweinshals Bell CNf Quick env. 860 g",
+   "produit": "Bell CNf Quick Schweinshals ca. 860g",
    "original": "Bell CNf Quick Schweinshals ca.860g",
    "prix": "15.45",
    "ancien": "30.95",
@@ -76,16 +58,16 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Filet de saumon fumé ASC Labeyrie",
+   "produit": "ASC Labeyrie Filet de saumon fumé",
    "original": "ASC Labeyrie Coeur fil.saumon fumé",
    "prix": "18.95",
    "ancien": "37.90",
    "rabais": 50,
-   "fin": "2026-12-02"
+   "fin": "2026-11-26"
   },
   {
    "magasin": "Coop",
-   "produit": "Nüssli fumé env. 1.09 kg",
+   "produit": "Nüssli fumé ca. 1.09 kg",
    "original": "Nüssli geräuchert ca. 1.09kg",
    "prix": "18.50",
    "ancien": "37.05",
@@ -94,7 +76,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Nuss-Schinkli Naturafarm Quick env. 1.1 kg",
+   "produit": "Naturafarm Quick Nuss-Schinkli ca. 1.1 kg",
    "original": "Naturafarm Quick Nuss-Schinkli ca. 1.1kg",
    "prix": "20.35",
    "ancien": "40.70",
@@ -103,12 +85,21 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Crevettes ASC Black Tiger avec queue, cuites \n(salées)",
+   "produit": "Crevettes ASC Black Tiger avec queue, cuites \n\n ",
    "original": "Crevetten ASC Black Tiger Tail-on gekocht",
    "prix": "24.90",
    "ancien": "49.85",
    "rabais": 50,
-   "fin": "2026-11-27"
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Betty Bossi pâte à mailänderli au beurre 3x500 g",
+   "original": "Betty Bossi Butter Mailänderli-Teig 3x500g",
+   "prix": "6.90",
+   "ancien": "13.80",
+   "rabais": 50,
+   "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
@@ -121,7 +112,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Saucisse de veau St-Gall 2 pièces 3x 280 g",
+   "produit": "St. Galler Saucisses de veau 2 pièces 3x 280 g",
    "original": "St. Galler Kalbsbratwurst 2 Stück 3x 280g",
    "prix": "9.95",
    "ancien": "17.25",
@@ -130,16 +121,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Cacahuètes 1 kg",
-   "original": "Erdnüsse",
-   "prix": "4.95",
-   "ancien": "8.95",
-   "rabais": 44,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Chicken Nuggets 1 paquet",
+   "produit": "Chicken Nuggets im Teig (Nuggets de poulet panés)",
    "original": "Chicken Nuggets im Teig",
    "prix": "15.95",
    "ancien": "27.35",
@@ -148,7 +130,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Rollschinkli (jambon roulé) env. 900 g",
+   "produit": "Rollschinkli Stotzen 900 g",
    "original": "Naturafarm Rollschinkli Stotzen ca. 900g",
    "prix": "20.70",
    "ancien": "35.10",
@@ -157,7 +139,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Bell Schüfeli fumé env. 800 g",
+   "produit": "Bell Schüfeli traditionell geräucht 800 g",
    "original": "Bell Schüfeli traditionell geräucht ca. 800g",
    "prix": "15.20",
    "ancien": "25.60",
@@ -166,7 +148,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Jus de citron Sicilia 1 L",
+   "produit": "Zitronensaft 1 L",
    "original": "Sicilia Zitronensaft 1L",
    "prix": "2.60",
    "ancien": "4.40",
@@ -184,7 +166,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Filets de saumon ASC",
+   "produit": "Lachsfilets",
    "original": "Lachsfilets ASC",
    "prix": "22.80",
    "ancien": "38.–",
@@ -193,7 +175,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Cordon bleu Appenzeller",
+   "produit": "Appenzeller Cordon bleu",
    "original": "Appenzeller Cordon bleu",
    "prix": "5.75",
    "ancien": "9.35",
@@ -202,7 +184,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Rohschinken Citterio 2x 90 g",
+   "produit": "Citterio Rohschinken 2x 90 g",
    "original": "Citterio Rohschinken 2x90g",
    "prix": "9.95",
    "ancien": "16.10",
@@ -211,7 +193,16 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Sauce tomate arrabbiata Rummo 3x 340 g",
+   "produit": "Feinkristallzucker 4x 1 kg",
+   "original": "Feinkristallzucker 4x1kg",
+   "prix": "4.60",
+   "ancien": "7.20",
+   "rabais": 36,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Rummo Sugo all Arrabbiata 3x 340 g",
    "original": "Rummo Sugo all Arrabbiata 3x 340g",
    "prix": "6.90",
    "ancien": "10.50",
@@ -220,20 +211,29 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Sauce tomate au basilic Rummo 3x 340 g",
+   "produit": "Rummo Sugo al Basilico 3x 340 g",
    "original": "Rummo Sugo al Basilico 3x 340g",
-   "prix": "6.90",
-   "ancien": "10.50",
+   "prix": "7.80",
+   "ancien": "11.85",
    "rabais": 34,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Pesto rosso Rummo 3x 190 g",
+   "produit": "Rummo Pesto Rosso 3x 190 g",
    "original": "Rummo Pesto Rosso 3x 190g",
    "prix": "7.80",
    "ancien": "11.85",
    "rabais": 34,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Raclette Aletsch 1/2 Laib ca. 2500 g",
+   "original": "Raclette Aletsch 1/2-Laib ca. 2500g",
+   "prix": "45.–",
+   "ancien": "70.–",
+   "rabais": 35,
    "fin": "2026-12-02"
   },
   {
@@ -247,7 +247,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Sauce bolognaise Rummo 3x 340 g",
+   "produit": "Sauce Bolognese Rummo 3x 340 g",
    "original": "Rummo Ragu alla Bolognese 3x 340g",
    "prix": "8.70",
    "ancien": "13.20",
@@ -256,34 +256,25 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Sucre cristallisé fin IP Suisse 4x 1 kg",
-   "original": "Feinkristallzucker 4x1kg",
-   "prix": "4.60",
-   "ancien": "7.20",
-   "rabais": 36,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Tomates pelées bio 3x 400 g",
+   "produit": "Tomates pelées BIO Naturaplan 3x 400 g",
    "original": "Naturaplan Bio Tomaten geschält 3x 400g",
-   "prix": "4.–",
-   "ancien": "6.–",
+   "prix": "4.00",
+   "ancien": "6.00",
    "rabais": 33,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Rösti fixfertig 3x 500 g",
+   "produit": "Rösti prêts à cuire 3x 500 g",
    "original": "Rösti fixfertig 3x 500g",
-   "prix": "5.–",
+   "prix": "5.00",
    "ancien": "7.50",
    "rabais": 33,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Rösti au jambon fumé et fromage 3x 500 g",
+   "produit": "Rösti jambon fumé et fromage 3x 500 g",
    "original": "Berner Rösti 3x 500g",
    "prix": "6.40",
    "ancien": "9.60",
@@ -292,7 +283,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Pâtes Orecchiette No.87 4x 500 g",
+   "produit": "Orecchiette Rummo No.87 4x 500 g",
    "original": "Rummo Orecchiette No.87 4x 500g",
    "prix": "7.50",
    "ancien": "11.20",
@@ -301,7 +292,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Spaghetti No.3 4x 500 g",
+   "produit": "Spaghetti Rummo No.3 4x 500 g",
    "original": "Rummo Spaghetti No.3 4x 500g",
    "prix": "7.50",
    "ancien": "11.20",
@@ -310,7 +301,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Mezzi Rigatoni No.51 4x 500 g",
+   "produit": "Rigatoni Rummo No.51 4x 500 g",
    "original": "Rummo Mezzi Rigatoni No.51 4x 500g",
    "prix": "7.50",
    "ancien": "11.20",
@@ -319,7 +310,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Penne Rigate No.66 4x 500 g",
+   "produit": "Penne Rigate Rummo No.66 4x 500 g",
    "original": "Rummo Penne Rigate No.66 4x 500g",
    "prix": "7.50",
    "ancien": "11.20",
@@ -328,25 +319,16 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Fusilli No.48 4x 500 g",
+   "produit": "Fusilli Rummo No.48 4x 500 g",
    "original": "Rummo Fusilli No.48 4x 500g",
-   "prix": "7.90",
-   "ancien": "11.85",
+   "prix": "7.50",
+   "ancien": "11.20",
    "rabais": 33,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Pizza surgelée Buitoni La Classica Due Formaggi",
-   "original": "Buitoni La Classica Due Formaggi",
-   "prix": "7.90",
-   "ancien": "11.90",
-   "rabais": 33,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Pizza surgelée Buitoni La Classica Tonno",
+   "produit": "Pizza Buitoni La Classica Tonno",
    "original": "Buitoni La Classica Pizza Tonno",
    "prix": "7.90",
    "ancien": "11.90",
@@ -364,11 +346,47 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Raclette en tranches nature 3x 440 g",
+   "produit": "Raclettekäse Scheiben Nature 3x 440 g",
    "original": "Raclettekäse Scheiben Nature 3x 440g",
    "prix": "21.95",
    "ancien": "32.85",
    "rabais": 33,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Naturafarm Rollschinkli Mini 360 g",
+   "original": "Naturafarm Rollschinkli Mini 360g",
+   "prix": "8.75",
+   "ancien": "12.75",
+   "rabais": 31,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Bell Quick Mini Schüfeli ca. 385 g",
+   "original": "Bell Quick Mini Schüfeli ca. 385g",
+   "prix": "8.20",
+   "ancien": "11.90",
+   "rabais": 31,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Bell Naturaplan Bio Quick Mini Schüfeli ca. 450 g",
+   "original": "Bell Naturaplan Bio Quick Mini Schüfeli ca. 450g",
+   "prix": "10.55",
+   "ancien": "15.30",
+   "rabais": 31,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Bell Bio Quick Rollschinkli ca. 390 g",
+   "original": "Bell Bio Quick Rollschinkli ca. 390g",
+   "prix": "14.60",
+   "ancien": "21.25",
+   "rabais": 31,
    "fin": "2026-12-02"
   },
   {
@@ -382,7 +400,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Äpfel Pink Lady",
+   "produit": "Äpfel Pink Lady vv süss-säuerlich IP-Suisse",
    "original": "Äpfel Pink Lady vv süss-säuerlich IP-Suisse",
    "prix": "3.60",
    "ancien": "5.20",
@@ -391,52 +409,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Rollschinkli Mini 360 g",
-   "original": "Naturafarm Rollschinkli Mini 360g",
-   "prix": "8.75",
-   "ancien": "12.75",
-   "rabais": 31,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Mini Schüfeli 385 g",
-   "original": "Bell Quick Mini Schüfeli ca. 385g",
-   "prix": "8.20",
-   "ancien": "11.90",
-   "rabais": 31,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Mini Schüfeli Bio 450 g",
-   "original": "Bell Naturaplan Bio Quick Mini Schüfeli ca. 450g",
-   "prix": "10.55",
-   "ancien": "15.30",
-   "rabais": 31,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Bio Rollschinkli 390 g",
-   "original": "Bell Bio Quick Rollschinkli ca. 390g",
-   "prix": "14.60",
-   "ancien": "21.25",
-   "rabais": 31,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Chocolat à cuisiner Cailler Dessert blanc 100 g",
-   "original": "Cailler Dessert Weisse Schokoladentafel",
-   "prix": "3.45",
-   "ancien": "4.95",
-   "rabais": 30,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Chocolat à cuisiner Cailler Dessert au lait 100 g",
+   "produit": "Cailler Dessert Milchschokolade Tafel",
    "original": "Cailler Dessert Milchschokolade Tafel",
    "prix": "3.45",
    "ancien": "4.95",
@@ -445,25 +418,16 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Chocolat à cuisiner Cailler Dessert noir 80% 100 g",
-   "original": "Cailler Dessert 80% Dunkle Schokolade Tafel",
-   "prix": "3.45",
-   "ancien": "4.95",
+   "produit": "Roland Salzsticks 3x200g",
+   "original": "Roland Salzsticks 3x200g",
+   "prix": "7.60",
+   "ancien": "10.95",
    "rabais": 30,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Chocolat à cuisiner Cailler Dessert noir 64% 100 g",
-   "original": "Cailler Dessert 64% Dunkle Schokolade Tafel",
-   "prix": "4.85",
-   "ancien": "6.95",
-   "rabais": 30,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Pommes de terre frites surgelées 1-2-3 (McCain)",
+   "produit": "McCain Frites 1-2-3",
    "original": "McCain 1-2-3 Frites",
    "prix": "9.90",
    "ancien": "14.20",
@@ -472,7 +436,16 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Rana Gnocchi di Patate 3x 500g",
+   "produit": "Rollschinkli Mini 390 g",
+   "original": "Naturafarm Quick Rollschinkli Mini ca. 390g",
+   "prix": "10.50",
+   "ancien": "15.20",
+   "rabais": 30,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Gnocchi di Patate 3 x 500 g",
    "original": "Rana Gnocchi di Patate 3x 500g",
    "prix": "11.55",
    "ancien": "16.50",
@@ -481,7 +454,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Bell Naturafarm Quick Mini Nüssli ca. 550 g",
+   "produit": "Bell Naturafarm Quick Mini Nüssli 550 g",
    "original": "Bell Naturafarm Quick Mini Nüssli ca. 550g",
    "prix": "12.65",
    "ancien": "18.15",
@@ -490,7 +463,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Rana Tortelloni aux champignons porcini 3x 250 g",
+   "produit": "Rana Tortelloni ai Funghi Porcini 3x 250 g",
    "original": "Rana Tortelloni ai Funghi Porcini 3x 250g",
    "prix": "13.85",
    "ancien": "19.80",
@@ -499,7 +472,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Rana Cappelletti au jambon de Parme 3x 250 g",
+   "produit": "Rana Cappelletti Prosciutto di Parma 3x 250 g",
    "original": "Rana Cappelletti Prosciutto di Parma 3x 250g",
    "prix": "13.85",
    "ancien": "19.80",
@@ -508,7 +481,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Rana Ravioli ricotta et épinards 3x 250 g",
+   "produit": "Rana Ravioli Ricotta & Spinat 3x 250 g",
    "original": "Rana Ravioli Ricotta & Spinat 3x 250g",
    "prix": "13.85",
    "ancien": "19.80",
@@ -517,7 +490,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Lait entier UHT 3.5% IP-Suisse 6x1 l (2x 6 l)",
+   "produit": "Lait entier UHT 3,5 % IP-Suisse 6x 1 l (2x 6 l)",
    "original": "Vollmilch UHT 3.5% IP-Suisse 6x1l 2x 6l",
    "prix": "13.70",
    "ancien": "19.80",
@@ -526,7 +499,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Boisson au lait UHT 1.5% IP-Suisse 6x1 l (2x 6 l)",
+   "produit": "Lait demi-écrémé UHT 1,5 % IP-Suisse 6x 1 l (2x 6 l)",
    "original": "Milchdrink UHT 1.5% IP-Suisse 6x1l 2x 6l",
    "prix": "13.70",
    "ancien": "19.80",
@@ -535,28 +508,10 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Ovomaltine Crisp Müesli",
-   "original": "Ovomaltine Crisp Müesli",
-   "prix": "14.50",
-   "ancien": "20.85",
-   "rabais": 30,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Mövenpick Wildlachs Coho Alaska 180 g",
+   "produit": "Saumon sauvage fumé 180 g",
    "original": "Mövenpick Wildlachs Coho Alaska MSC 180g",
    "prix": "16.95",
    "ancien": "24.45",
-   "rabais": 30,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Château Sociando-Mallet Haut-Médoc AOC 2019",
-   "original": "",
-   "prix": "38.45",
-   "ancien": "54.95",
    "rabais": 30,
    "fin": "2026-12-02"
   },
@@ -566,21 +521,12 @@
    "original": "Wolfsbarsch ganz ASC 2 Stück 640g",
    "prix": "12.95",
    "ancien": "17.90",
-   "rabais": 27,
+   "rabais": 28,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Lachsfilet ohne Haut",
-   "original": "Lachsfilet ASC Royal ohne Haut",
-   "prix": "19.95",
-   "ancien": "27.40",
-   "rabais": 27,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Bio Cherry Tomaten Datterino",
+   "produit": "Bio Cherry Datterino",
    "original": "Bio Cherry Datterino",
    "prix": "3.95",
    "ancien": "5.40",
@@ -598,7 +544,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Naturaplan Bio Mayonnaise 2x 265 g",
+   "produit": "Naturaplan Bio Mayonnaise 2x 265g",
    "original": "Naturaplan Bio Mayonnaise 2x 265g",
    "prix": "4.85",
    "ancien": "6.50",
@@ -607,7 +553,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Pizza jambon (Betty Bossi Pizza Prosciutto)",
+   "produit": "Betty Bossi Pizza Prosciutto",
    "original": "Betty Bossi Pizza Prosciutto",
    "prix": "8.95",
    "ancien": "11.95",
@@ -616,7 +562,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Farine demi-blanche Bio 4 x 1 kg",
+   "produit": "Naturaplan Bio Halbweissmehl 4x1kg",
    "original": "Naturaplan Bio Halbweissmehl 4x1kg",
    "prix": "9.60",
    "ancien": "12.80",
@@ -625,19 +571,10 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Farine blanche Bio 4 x 1 kg",
+   "produit": "Naturaplan Bio Weissmehl 4x1kg",
    "original": "Naturaplan Bio Weissmehl 4x1kg",
-   "prix": "9.00",
-   "ancien": "12.00",
-   "rabais": 25,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Naturaplan Bio Urdinkelmehl hell 4x1kg",
-   "original": "Naturaplan Bio Urdinkelmehl hell 4x1kg",
-   "prix": "15.75",
-   "ancien": "21.–",
+   "prix": "9.70",
+   "ancien": "12.95",
    "rabais": 25,
    "fin": "2026-12-02"
   },
@@ -652,24 +589,6 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Buitoni Piccolinis Pizza Tomate Mozzarella 40 Stück",
-   "original": "Buitoni Piccolinis Pizza Tomate Mozzarella 40 Stück",
-   "prix": "16.50",
-   "ancien": "22.–",
-   "rabais": 25,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Buitoni Piccolinis Pizza Prosciutto Formaggio 40 Stück",
-   "original": "Buitoni Piccolinis Pizza Prosciutto Formaggio 40 Stück",
-   "prix": "16.50",
-   "ancien": "22.–",
-   "rabais": 25,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
    "produit": "Äpfel Jazz 1 kg",
    "original": "Äpfel Jazz vv süss-säuerlich IP-Suisse",
    "prix": "2.95",
@@ -679,7 +598,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Petit Suisse rouge 6x50 g",
+   "produit": "Petit Suisse rot 6x50 g",
    "original": "Petit Suisse rot 6x50g Duo",
    "prix": "3.95",
    "ancien": "5.20",
@@ -688,7 +607,34 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Crevettes cuites 300 g",
+   "produit": "Buitoni Piccolinis Pizza Tomate Mozzarella 40 pièces",
+   "original": "Buitoni Piccolinis Pizza Tomate Mozzarella 40 Stück",
+   "prix": "16.50",
+   "ancien": "22.–",
+   "rabais": 25,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Buitoni Piccolinis Pizza Jambon Fromage 40 pièces",
+   "original": "Buitoni Piccolinis Pizza Prosciutto Formaggio 40 Stück",
+   "prix": "16.50",
+   "ancien": "22.–",
+   "rabais": 25,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Naturaplan Bio Farine d'épeautre clair 4x1 kg",
+   "original": "Naturaplan Bio Urdinkelmehl hell 4x1kg",
+   "prix": "15.75",
+   "ancien": "21.–",
+   "rabais": 25,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Crevettes cuites 1 kg",
    "original": "Crevetten gekocht ASC",
    "prix": "16.95",
    "ancien": "22.05",
@@ -697,7 +643,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Naturafarm Fermier Schinken 2x 130g",
+   "produit": "Jambon fermier Naturafarm 2x 130 g",
    "original": "Naturafarm Fermier Schinken 2x 130g",
    "prix": "8.95",
    "ancien": "11.50",
@@ -706,7 +652,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Bell Bündnerfleisch ca. 350g",
+   "produit": "Viande séchée des Grisons Bell env. 350 g",
    "original": "Bell Bündnerfleisch ca. 350g",
    "prix": "29.40",
    "ancien": "38.15",
@@ -715,7 +661,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Naturafarm Schweins Saltimbocca",
+   "produit": "Saltimbocca de porc Naturafarm",
    "original": "Naturafarm Schweins Saltimbocca",
    "prix": "2.95",
    "ancien": "3.75",
@@ -724,106 +670,7 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Emmi Joghurt Pur Aprikose 4x150g",
-   "original": "Emmi Joghurt Pur Aprikose 4x150g",
-   "prix": "3.60",
-   "ancien": "4.60",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Emmi Joghurt Pur Heidelbeer 4x150g",
-   "original": "Emmi Joghurt Pur Heidelbeer 4x150g",
-   "prix": "3.60",
-   "ancien": "4.60",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Emmi Joghurt Pur Himbeer 4x150g",
-   "original": "Emmi Joghurt Pur Himbeer 4x150g",
-   "prix": "3.60",
-   "ancien": "4.60",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Emmi Joghurt Pur Erdbeer 4x150g",
-   "original": "Emmi Joghurt Pur Erdbeer 4x150g",
-   "prix": "4.50",
-   "ancien": "5.70",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "La Laitière Crème Chantilly Chocolat 8x100g",
-   "original": "La Laitière Crème Chantilly Chocolat 8x100g",
-   "prix": "4.95",
-   "ancien": "6.30",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Birnenhälften 3x 230g",
-   "original": "Birnen-hälften 3x 230g",
-   "prix": "6.45",
-   "ancien": "8.20",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Grana Padano DOP 3/4-fett ca. 350g",
-   "original": "Grana Padano DOP 3/4-fett ca. 350g",
-   "prix": "7.80",
-   "ancien": "9.90",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Le Gruyère AOP surchoix ca. 2x280g 560g",
-   "original": "Le Gruyère AOP surchoix ca. 2x280g 560g",
-   "prix": "10.95",
-   "ancien": "13.95",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Naturafarm Speck-Würfeli ca. 480g",
-   "original": "Naturafarm Speck-Würfeli ca. 480g",
-   "prix": "21.95",
-   "ancien": "27.95",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Fondue Moitié-Moitié frisch mit Wein 2x600g",
-   "original": "Fondue Moitié-Moitié frisch mit Wein 2x600g",
-   "prix": "29.95",
-   "ancien": "37.95",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Cher-Mignon Trockenfleisch ca. 400g",
-   "original": "Cher-Mignon Trockenfleisch ca. 400g",
-   "prix": "36.95",
-   "ancien": "46.95",
-   "rabais": 21,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Frucht Cocktail 3x 250g",
+   "produit": "Cocktail de fruits 3x 250 g",
    "original": "Frucht Cocktail 3x 250g",
    "prix": "2.60",
    "ancien": "3.30",
@@ -832,8 +679,143 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Tagessalat 250g",
+   "produit": "Yogourt nature Emmi abricot 4x 150 g",
+   "original": "Emmi Joghurt Pur Aprikose 4x150g",
+   "prix": "3.60",
+   "ancien": "4.60",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Yogourt nature Emmi myrtille 4x 150 g",
+   "original": "Emmi Joghurt Pur Heidelbeer 4x150g",
+   "prix": "3.60",
+   "ancien": "4.60",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Yogourt nature Emmi framboise 4x 150 g",
+   "original": "Emmi Joghurt Pur Himbeer 4x150g",
+   "prix": "3.60",
+   "ancien": "4.60",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Yogourt nature Emmi fraise 4x 150 g",
+   "original": "Emmi Joghurt Pur Erdbeer 4x150g",
+   "prix": "3.60",
+   "ancien": "4.60",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "La Laitière crème chantilly chocolat 8x 100 g",
+   "original": "La Laitière Crème Chantilly Chocolat 8x100g",
+   "prix": "4.50",
+   "ancien": "5.70",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Poires en moitiés 3x 230 g",
+   "original": "Birnen-hälften 3x 230g",
+   "prix": "4.95",
+   "ancien": "6.30",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Grana Padano DOP 3/4 gras env. 350 g",
+   "original": "Grana Padano DOP 3/4-fett ca. 350g",
+   "prix": "6.45",
+   "ancien": "8.20",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Le Gruyère AOP surchoix env. 2x 280 g (560 g)",
+   "original": "Le Gruyère AOP surchoix ca. 2x280g 560g",
+   "prix": "10.05",
+   "ancien": "12.85",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Lard en dés Naturafarm env. 480 g",
+   "original": "Naturafarm Speck-Würfeli ca. 480g",
+   "prix": "12.40",
+   "ancien": "15.80",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Fondue Moitié-Moitié fraîche au vin 2x 600 g",
+   "original": "Fondue Moitié-Moitié frisch mit Wein 2x600g",
+   "prix": "23.50",
+   "ancien": "29.90",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Viande séchée Cher-Mignon env. 400 g",
+   "original": "Cher-Mignon Trockenfleisch ca. 400g",
+   "prix": "33.00",
+   "ancien": "42.00",
+   "rabais": 21,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Naturafarm Brustspitz de porc",
+   "original": "Naturafarm Schweins Brustspitz",
+   "prix": "2.55",
+   "ancien": "3.20",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Smelties Bio Maisstangen mit Hirse",
+   "original": "Smelties Bio Maisstangen mit Hirse ab 6+ Monate",
+   "prix": "2.95",
+   "ancien": "3.70",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Schweinsplätzli Nierstück 500 g",
+   "original": "Naturafarm Schweinsplätzli Nierstück",
+   "prix": "2.95",
+   "ancien": "3.70",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Tagessalat 250 g",
    "original": "Tagessalat",
+   "prix": "3.95",
+   "ancien": "4.95",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Orangen blond ca. 1 kg",
+   "original": "Primagusto Orangen blond ca. 1kg",
    "prix": "3.60",
    "ancien": "4.50",
    "rabais": 20,
@@ -841,8 +823,8 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Primagusto Orangen blond ca. 1kg",
-   "original": "Primagusto Orangen blond ca. 1kg",
+   "produit": "Schweinsschulter Braten",
+   "original": "Naturafarm Schweinsschulter Braten",
    "prix": "3.10",
    "ancien": "3.90",
    "rabais": 20,
@@ -850,26 +832,8 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Naturafarm Schweinsplätzli Nierstück",
-   "original": "Naturafarm Schweinsplätzli Nierstück",
-   "prix": "2.65",
-   "ancien": "3.35",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Naturafarm Schweins Brustspitz",
-   "original": "Naturafarm Schweins Brustspitz",
-   "prix": "2.35",
-   "ancien": "2.95",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Naturafarm Schweinsschulter Braten",
-   "original": "Naturafarm Schweinsschulter Braten",
+   "produit": "Schweinsstotzenplätzli",
+   "original": "Naturafarm Schweins Stotzenplätzli",
    "prix": "3.45",
    "ancien": "4.35",
    "rabais": 20,
@@ -877,46 +841,127 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Naturafarm Schweins Stotzenplätzli",
-   "original": "Naturafarm Schweins Stotzenplätzli",
-   "prix": "3.15",
-   "ancien": "3.95",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Naturafarm Schweinsgeschnetzeltes",
+   "produit": "Schweinsgeschnetzeltes",
    "original": "Naturafarm Schweinsgeschnetzeltes",
-   "prix": "3.–",
+   "prix": "3.",
    "ancien": "3.75",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Naturafarm Schweinshalsplätzli",
-   "original": "Naturafarm Schweinshalsplätzli",
-   "prix": "4.60",
-   "ancien": "5.80",
+   "produit": "Schweinsvoressen",
+   "original": "Naturafarm Schweinsvoressen",
+   "prix": "3.10",
+   "ancien": "3.90",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Pfirsichhälften 3x 240g",
-   "original": "Pfirsichhälften 3x 240g",
+   "produit": "Schweinsbrust Costine",
+   "original": "Naturafarm Schweinsbrust Costine",
+   "prix": "3.10",
+   "ancien": "3.90",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Schweizer Gerstensuppe (Schwyzer Gerstensuppe mit Mostbröckli & Rohschinken)",
+   "original": "La Bérénice Schwyzer Gerstensuppe",
    "prix": "4.40",
-   "ancien": "5.55",
+   "ancien": "5.50",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Naturaplan Bio Clementinen",
+   "produit": "Lauchcremesuppe",
+   "original": "La Bérénice Lauchcremesuppe",
+   "prix": "4.40",
+   "ancien": "5.50",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Gemüsesuppe",
+   "original": "La Bérénice Gemüsesuppe",
+   "prix": "4.40",
+   "ancien": "5.50",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Kartoffelsuppe mit Speck",
+   "original": "La Bérénice Kartoffelsuppe",
+   "prix": "4.40",
+   "ancien": "5.50",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Steinpilzsuppe",
+   "original": "La Berenice Steinpilzsuppe",
+   "prix": "4.40",
+   "ancien": "5.50",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Clementinen Bio 500 g",
    "original": "Naturaplan Bio Clementinen",
    "prix": "4.75",
    "ancien": "5.95",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Schweinsnierstückssteak mit Schwarte",
+   "original": "Naturafarm Schweinsnierstücksteak mit Schwarte",
+   "prix": "5.60",
+   "ancien": "7.",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Schweinsnierstück",
+   "original": "Naturafarm Schweinsnierstück",
+   "prix": "5.90",
+   "ancien": "7.40",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Schweinsschälrippen lang",
+   "original": "Naturafarm Schweinsschälrippen lang",
+   "prix": "5.85",
+   "ancien": "7.35",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Schweinskoteletts mit Schwarte",
+   "original": "Naturafarm Schweinskoteletts mit Schwarte",
+   "prix": "5.15",
+   "ancien": "6.45",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Schweinskoteletts",
+   "original": "Naturafarm Schweinskoteletts",
+   "prix": "5.80",
+   "ancien": "7.25",
    "rabais": 20,
    "fin": "2026-12-02"
   },
@@ -931,46 +976,10 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Naturafarm Schweinsnierstücksteak avec couenne",
-   "original": "Naturafarm Schweinsnierstücksteak mit Schwarte",
-   "prix": "5.60",
-   "ancien": "7.–",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Naturafarm Schweinsnierstück",
-   "original": "Naturafarm Schweinsnierstück",
-   "prix": "5.90",
-   "ancien": "7.40",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Naturafarm Schweinsschälrippen longues",
-   "original": "Naturafarm Schweinsschälrippen lang",
-   "prix": "5.85",
-   "ancien": "7.35",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Naturafarm Schweinskoteletts avec couenne",
-   "original": "Naturafarm Schweinskoteletts mit Schwarte",
-   "prix": "5.15",
-   "ancien": "6.45",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Naturafarm Schweinskoteletts",
-   "original": "Naturafarm Schweinskoteletts",
-   "prix": "5.80",
-   "ancien": "7.25",
+   "produit": "Schweinshalsplätzli",
+   "original": "Naturafarm Schweinshalsplätzli",
+   "prix": "5.25",
+   "ancien": "6.60",
    "rabais": 20,
    "fin": "2026-12-02"
   },
@@ -985,6 +994,42 @@
   },
   {
    "magasin": "Coop",
+   "produit": "Naturaplan Bio Mandeln gemahlen 100 g",
+   "original": "Naturaplan Bio Mandeln gemahlen",
+   "prix": "6.70",
+   "ancien": "8.40",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Pariser-Schnitzel",
+   "original": "Pariser-Schnitzel",
+   "prix": "7.",
+   "ancien": "8.75",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Schweins Cordon bleu Stotzen",
+   "original": "Naturafarm Schweins Cordon bleu Stotzen",
+   "prix": "6.20",
+   "ancien": "7.75",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Schweins Hals Cordon bleu",
+   "original": "Naturafarm Schweins Hals Cordon bleu",
+   "prix": "6.80",
+   "ancien": "8.60",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
    "produit": "Naturafarm Schweinsnierstück Pfeffermarinade",
    "original": "Naturafarm Schweinsnierstück Pfeffermarinade",
    "prix": "6.05",
@@ -994,46 +1039,118 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Naturafarm Schweins Cordon bleu Stotzen",
-   "original": "Naturafarm Schweins Cordon bleu Stotzen",
-   "prix": "6.20",
-   "ancien": "7.75",
+   "produit": "Pfirsichhälften 3x 240 g",
+   "original": "Pfirsichhälften 3x 240g",
+   "prix": "4.40",
+   "ancien": "5.55",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Naturafarm Schweins Hals Cordon bleu",
-   "original": "Naturafarm Schweins Hals Cordon bleu",
-   "prix": "6.80",
-   "ancien": "8.60",
+   "produit": "Lebkuchen Klaus 6x 50 g",
+   "original": "Lebkuchen Klaus 6x 50g",
+   "prix": "4.80",
+   "ancien": "6.–",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Pariser-Schnitzel",
-   "original": "Pariser-Schnitzel",
-   "prix": "7.–",
-   "ancien": "8.75",
+   "produit": "Roulade Cappuccino (glace)",
+   "original": "Roulade Cappuccino",
+   "prix": "4.75",
+   "ancien": "5.95",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Naturafarm Tessinersteak",
+   "produit": "Parfait Mokka 4x 100 ml (glace)",
+   "original": "Parfait Mokka 4x100ml",
+   "prix": "4.75",
+   "ancien": "5.95",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "La Laitière Mousse Chantilly Schokolade 8x 90 g",
+   "original": "La Laitière Mousse Chantilly Schokolade 8x90g",
+   "prix": "5.35",
+   "ancien": "6.70",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Emmi Caffè Latte Cappuccino 3x 230 ml",
+   "original": "Emmi Caffè Latte Cappuccino 3x 230ml",
+   "prix": "5.25",
+   "ancien": "6.60",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Emmi Caffè Latte Macchiato 3x 230 ml",
+   "original": "Emmi Caffè Latte Macchiato 3x 230ml",
+   "prix": "5.95",
+   "ancien": "7.50",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Emmi Caffè Latte Double Zero 3x 230 ml",
+   "original": "Emmi Caffè Latte Double Zero 3x 230ml",
+   "prix": "5.75",
+   "ancien": "7.20",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Mini Panettone 4x 90 g",
+   "original": "Mini Panettone 4x90g",
+   "prix": "5.90",
+   "ancien": "7.40",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Betty Bossi Jungsalat mit Kräutern",
+   "original": "Betty Bossi Jungsalat mit Kräutern",
+   "prix": "5.75",
+   "ancien": "7.20",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Mini Pandoro 4x 90 g",
+   "original": "Mini Pandoro 4x90g",
+   "prix": "5.90",
+   "ancien": "7.40",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Naturaplan Bio Kokos geraspelt",
+   "original": "Naturaplan Bio Kokos geraspelt",
+   "prix": "6.05",
+   "ancien": "7.60",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Tessinersteak (porc) 1 kg",
    "original": "Naturafarm Tessinersteak",
    "prix": "7.05",
    "ancien": "8.85",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Coop",
-   "produit": "Naturaplan Bio Mandeln gemahlen 1 pièce",
-   "original": "Naturaplan Bio Mandeln gemahlen",
-   "prix": "6.70",
-   "ancien": "8.40",
    "rabais": 20,
    "fin": "2026-12-02"
   },
@@ -1048,75 +1165,120 @@
   },
   {
    "magasin": "Coop",
-   "produit": "Betty Bossi Jungsalat mit Kräutern",
-   "original": "Betty Bossi Jungsalat mit Kräutern",
-   "prix": "5.90",
-   "ancien": "7.40",
+   "produit": "Cordon bleu de porc au fromage et jambon 1 kg",
+   "original": "Naturafarm Schweins Cordon bleu Nierstück",
+   "prix": "7.45",
+   "ancien": "9.35",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "Naturaplan Bio Kokos geraspelt",
-   "original": "Naturaplan Bio Kokos geraspelt",
-   "prix": "5.90",
-   "ancien": "7.40",
+   "produit": "Saucisson vaudois de porc 1 pièce env. 400 g",
+   "original": "Naturafarm Waadtländer Saucisson 1 Stück ca. 400g",
+   "prix": "7.80",
+   "ancien": "9.80",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "La Bérénice Schwyzer Gerstensuppe",
-   "original": "La Bérénice Schwyzer Gerstensuppe",
-   "prix": "4.40",
-   "ancien": "5.50",
+   "produit": "Ananas en tranches 6x 140 g",
+   "original": "Ananas 4 Scheiben 6x 140g",
+   "prix": "7.20",
+   "ancien": "9.–",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "La Bérénice Lauchcremesuppe",
-   "original": "La Bérénice Lauchcremesuppe",
-   "prix": "4.40",
-   "ancien": "5.50",
+   "produit": "Cordon bleu grison 1 kg",
+   "original": "Bündner Cordon bleu",
+   "prix": "8.–",
+   "ancien": "10.–",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "La Bérénice Gemüsesuppe",
-   "original": "La Bérénice Gemüsesuppe",
-   "prix": "4.40",
-   "ancien": "5.50",
+   "produit": "Steak de porc au lard fumé 1 kg",
+   "original": "Naturafarm Schweinesteak mit Bratspeck",
+   "prix": "8.95",
+   "ancien": "11.20",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "La Bérénice Kartoffelsuppe",
-   "original": "La Bérénice Kartoffelsuppe",
-   "prix": "4.40",
-   "ancien": "5.50",
+   "produit": "Filet de porc 1 kg",
+   "original": "Naturafarm Schweinsfilet",
+   "prix": "9.–",
+   "ancien": "11.30",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Coop",
-   "produit": "La Berenice Steinpilzsuppe",
-   "original": "La Berenice Steinpilzsuppe",
-   "prix": "4.40",
-   "ancien": "5.50",
+   "produit": "Brochettes de filet de porc au lard fumé 1 kg",
+   "original": "Naturafarm Schweinsfilet Spiessli mit Speck",
+   "prix": "9.35",
+   "ancien": "11.70",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Brochettes de filet de porc au lard et aux épices 1 kg",
+   "original": "Naturafarm Schweinsfilet Spiessli mit Speck und...",
+   "prix": "9.50",
+   "ancien": "11.90",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Steak Partyfilet de porc 1 kg",
+   "original": "Naturafarm Partyfilet Steak",
+   "prix": "10.10",
+   "ancien": "12.65",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Langue de veau cuite env. 300 g",
+   "original": "Bell Quick Kalbs-Züngli gekocht ca. 300g",
+   "prix": "10.05",
+   "ancien": "12.60",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Salami Citterio Citterino env. 270 g",
+   "original": "Citterio Salami Citterino ca. 270g",
+   "prix": "10.35",
+   "ancien": "13.05",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Coop",
+   "produit": "Lotte (baudroie) sans peau 1 kg",
+   "original": "Seeteufelfilets ohne Haut",
+   "prix": "11.10",
+   "ancien": "13.90",
    "rabais": 20,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Migros",
-   "produit": "Tentacules de poulpe 500 g",
-   "original": "Pulpo-Tentakel",
+   "produit": "Fruits de Mer Pulpo-Tentakel 500 g",
+   "original": "Fruits de Mer Pulpo-Tentakel",
    "prix": "19.–",
    "ancien": "32.25",
    "rabais": 41,
-   "fin": "2002-12-02"
+   "fin": "2026-12-02"
   },
   {
    "magasin": "Migros",
@@ -1129,7 +1291,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Saumon fumé Migros 300 g",
+   "produit": "Migros Lachsrückenfilet geräuchert 300 g",
    "original": "Migros Lachsrückenfilet geräuchert",
    "prix": "11.90",
    "ancien": "19.90",
@@ -1138,7 +1300,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Poulet Crispy Don Pollo 1.4 kg",
+   "produit": "Don Pollo Poulet Crispy 1.4 kg",
    "original": "Don Pollo Poulet Crispy",
    "prix": "11.60",
    "ancien": "19.40",
@@ -1147,16 +1309,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Tomates cerises sur branche 500 g",
-   "original": "Cherrytomaten am Zweig",
-   "prix": "2.50",
-   "ancien": "3.95",
-   "rabais": 36,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Fondue chinoise de dinde Migros 400 g",
+   "produit": "Migros Fondue Chinoise Truten 400 g",
    "original": "Migros Fondue Chinoise Truten",
    "prix": "9.–",
    "ancien": "13.90",
@@ -1165,7 +1318,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Noix de Saint-Jacques crues Pelican 2 x 200 g",
+   "produit": "Pelican Jakobsnüsse roh 2 x 200 g",
    "original": "Pelican Jakobsnüsse roh, MSC, Duo-Pack",
    "prix": "20.70",
    "ancien": "31.90",
@@ -1174,7 +1327,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Thon rose Migros dans l'huile 6 x 155 g",
+   "produit": "Migros Rosa Thon in Öl 6 x 155 g",
    "original": "Migros Rosa Thon in Öl, MSC",
    "prix": "5.80",
    "ancien": "9.–",
@@ -1183,7 +1336,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Mini Schüfeli Quick 100 g",
+   "produit": "Quick Mini Schüfeli 100 g",
    "original": "Quick Mini Schüfeli, IP-SUISSE",
    "prix": "1.65",
    "ancien": "2.50",
@@ -1192,7 +1345,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Schüfeli Quick 100 g",
+   "produit": "Quick Schüfeli 100 g",
    "original": "Quick Schüfeli, IP-SUISSE",
    "prix": "1.65",
    "ancien": "2.50",
@@ -1201,7 +1354,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Hachis rôti Migros 100 g",
+   "produit": "Migros Hackbraten 100 g",
    "original": "Migros Hackbraten",
    "prix": "1.30",
    "ancien": "1.95",
@@ -1210,7 +1363,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Lapin découpé Migros 100 g",
+   "produit": "Migros Kaninchen geschnitten 100 g",
    "original": "Migros Kaninchen geschnitten",
    "prix": "1.95",
    "ancien": "2.95",
@@ -1219,7 +1372,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Jambon Quick aux noix Mini 100 g",
+   "produit": "Quick Nuss-Schinkli Mini 100 g",
    "original": "Quick Nuss-Schinkli Mini, IP-SUISSE",
    "prix": "1.95",
    "ancien": "2.95",
@@ -1228,7 +1381,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Jarret roulé Quick M-Classic 100 g",
+   "produit": "M-Classic Quick Rollschinkli Stotzen 100 g",
    "original": "M-Classic Quick Rollschinkli Stotzen",
    "prix": "1.60",
    "ancien": "2.40",
@@ -1237,7 +1390,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Jambon Quick aux noix 100 g",
+   "produit": "Quick Nuss-Schinkli 100 g",
    "original": "Quick Nuss-Schinkli, IP-SUISSE",
    "prix": "1.95",
    "ancien": "2.95",
@@ -1246,7 +1399,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Tortellini Anna's Best 3 x 300 g",
+   "produit": "Anna's Best Tortelloni gekühlt 3 x 300 g",
    "original": "Anna's Best Tortelloni, gekühlt, 3er-Pack",
    "prix": "7.90",
    "ancien": "11.85",
@@ -1255,7 +1408,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Émincé de poulet Optigal 100 g",
+   "produit": "Optigal Pouletgeschnetzeltes 100 g",
    "original": "Optigal Pouletgeschnetzeltes",
    "prix": "2.25",
    "ancien": "3.35",
@@ -1264,7 +1417,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Rognons de porc Plätzli IP-SUISSE 100 g",
+   "produit": "Schweins-Nierstückplätzli 100 g",
    "original": "Schweins-Nierstückplätzli, IP-SUISSE",
    "prix": "1.95",
    "ancien": "2.85",
@@ -1273,7 +1426,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Passata de tomates Longobardi 4 x 700 g",
+   "produit": "Longobardi Passata di Pomodoro 4 x 700 g",
    "original": "Longobardi Passata di Pomodoro, 4er-Pack",
    "prix": "7.–",
    "ancien": "10.–",
@@ -1282,7 +1435,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Ailes de poulet Optigal 1 kg",
+   "produit": "Optigal Pouletflügeli 1 kg",
    "original": "Optigal Pouletflügeli",
    "prix": "8.40",
    "ancien": "12.–",
@@ -1291,7 +1444,16 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Cornichons en bocal Condy 290 g",
+   "produit": "Cherrytomaten am Zweig 500 g",
+   "original": "Cherrytomaten am Zweig",
+   "prix": "2.50",
+   "ancien": "3.95",
+   "rabais": 36,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Condy Gewürzgurken 290 g",
    "original": "Alle Condy-Essiggemüse und -Antipasti",
    "prix": "2.07",
    "ancien": "2.95",
@@ -1309,7 +1471,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Crevettes crues décortiquées 750 g",
+   "produit": "Crevettes roses crues décortiquées 750 g",
    "original": "Pelican Crevetten roh und geschält, ASC",
    "prix": "4.45",
    "ancien": "5.95",
@@ -1327,7 +1489,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Fondue chinoise de veau 350 g",
+   "produit": "Fondue chinoise de veau Migros 350 g",
    "original": "Migros Fondue Chinoise Kalb",
    "prix": "14.95",
    "ancien": "19.95",
@@ -1336,7 +1498,16 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Poires Kaiser Alexander le kg",
+   "produit": "Garniture pour toast IP-SUISSE Duo-Pack 2 x 150 g",
+   "original": "Toastauflage, IP-SUISSE, Duo-Pack",
+   "prix": "5.95",
+   "ancien": "7.90",
+   "rabais": 24,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Poires Kaiser Alexander 1 kg",
    "original": "Birnen Kaiser Alexander",
    "prix": "2.51",
    "ancien": "3.30",
@@ -1345,7 +1516,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Saucisses de veau St-Gall IGP 2 x 260 g",
+   "produit": "Cervelas de veau St-Gall IGP Duo-Pack 4 x 260 g",
    "original": "Spécialité Suisse St. Galler Kalbsbratwürste, IGP, Duo-Pack",
    "prix": "5.50",
    "ancien": "7.20",
@@ -1363,16 +1534,16 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Entrecôtes de bœuf Black Angus 100 g",
+   "produit": "Entrecôtes de bœuf Black Angus Migros 100 g",
    "original": "Migros Rindsentrecôtes Black Angus",
    "prix": "3.95",
-   "ancien": "5.–",
+   "ancien": "5.00",
    "rabais": 21,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Migros",
-   "produit": "Der starke Maxx 300 g",
+   "produit": "Der starke Maxx 100 g",
    "original": "Der starke Maxx",
    "prix": "1.95",
    "ancien": "2.45",
@@ -1381,7 +1552,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Filet de jambon de bœuf de porc (Schweinsstotzenfilet) 100 g",
+   "produit": "Filet de sous-noix de porc IP-SUISSE 100 g",
    "original": "Schweinsstotzenfilet, IP-SUISSE",
    "prix": "1.55",
    "ancien": "1.95",
@@ -1390,7 +1561,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Emmental Surchoix 250 g",
+   "produit": "Emmentaler Surchoix 250 g",
    "original": "Emmentaler Surchoix",
    "prix": "1.35",
    "ancien": "1.70",
@@ -1399,7 +1570,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Cordon-bleu de poulet 100 g",
+   "produit": "Cordons bleus de poulet Migros 100 g",
    "original": "Migros Poulet-Cordon-bleus",
    "prix": "1.80",
    "ancien": "2.25",
@@ -1408,7 +1579,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Gruyère rezent Bio AOP 300 g",
+   "produit": "Le Gruyère bio rezent AOP 300 g",
    "original": "Migros Bio Le Gruyère rezent, AOP",
    "prix": "2.35",
    "ancien": "2.95",
@@ -1417,7 +1588,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Sandwich XL clair 730 g",
+   "produit": "Sandwich XL clair IP-SUISSE 730 g",
    "original": "Migros XL-Sandwich hell, IP-SUISSE",
    "prix": "2.70",
    "ancien": "3.40",
@@ -1426,7 +1597,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Agneau, carré (Lammrack) 100 g",
+   "produit": "Gigot d'agneau Migros 100 g",
    "original": "Migros Lammrack",
    "prix": "4.35",
    "ancien": "5.45",
@@ -1435,10 +1606,10 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Bündnerfleisch Bio IGP 100 g",
+   "produit": "Viande séchée des Grisons bio IGP 100 g",
    "original": "Migros Bio Bündnerfleisch, IGP",
-   "prix": "5.60",
-   "ancien": "7.05",
+   "prix": "8.95",
+   "ancien": "11.19",
    "rabais": 20,
    "fin": "2026-12-02"
   },
@@ -1462,7 +1633,7 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Emmi good day lait drink sans lactose 1 litre",
+   "produit": "Milk drink Emmi good day sans lactose 1 litre",
    "original": "Emmi good day Milch Drink",
    "prix": "1.96",
    "ancien": "2.45",
@@ -1471,34 +1642,16 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Fruchtaufstrich 200 g",
-   "original": "Belle Journée Fruchtaufstriche",
-   "prix": "2.80",
-   "ancien": "3.50",
-   "rabais": 20,
-   "fin": "2026-12-02"
+   "produit": "Migros Lachsfilets mit Haut 500 g",
+   "original": "Migros Lachsfilets mit Haut, ASC",
+   "prix": "8.80",
+   "ancien": "11.–",
+   "rabais": 19,
+   "fin": "2002-12-02"
   },
   {
    "magasin": "Migros",
-   "produit": "Ketchup 500 ml",
-   "original": "Heinz-Ketchup",
-   "prix": "2.48",
-   "ancien": "3.10",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Silser Kleinbrote 65 g",
-   "original": "Silser-Kleinbrote im Offenverkauf",
-   "prix": "0.80",
-   "ancien": "1.00",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Kaffeerahm 500 ml",
+   "produit": "Valflora Kaffeerahm 500 ml",
    "original": "Valflora Kaffeerahm",
    "prix": "1.79",
    "ancien": "2.10",
@@ -1507,101 +1660,11 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Champignons braun 250 g",
-   "original": "Migros Bio Pilze (Champignons braun)",
-   "prix": "3.16",
-   "ancien": "3.95",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Bio Joghurt 180 g",
-   "original": "Bio Kefir Nature Drink und Joghurt",
-   "prix": "0.84",
-   "ancien": "1.05",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Gemüse-Kartoffel-Plätzli 2 x 180 g",
-   "original": "Migros Bio-Gemüse-Kartoffel-Plätzli",
-   "prix": "6.30",
-   "ancien": "7.90",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Kiri Doppelrahm Frischkäse 432 g",
-   "original": "Kiri-Doppelrahm Frischkäse",
-   "prix": "7.65",
-   "ancien": "9.60",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Garofalo Tortellini Prosciutto crudo 250 g",
-   "original": "Garofalo Frische-Pasta-Sortiment gekühlt",
-   "prix": "5.20",
-   "ancien": "6.50",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Raccard Raclettescheiben 900 g",
-   "original": "Raccard Raclettescheiben",
-   "prix": "18.80",
-   "ancien": "23.50",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Emmi Aktifit Joghurtdrink 6 x 65 ml",
-   "original": "Emmi Aktifit Joghurtdrinks",
-   "prix": "3.84",
-   "ancien": "4.80",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Alfredo Mozzarella 150 g",
-   "original": "Alfredo Mozzarellas",
-   "prix": "1.20",
-   "ancien": "1.50",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Cashewkerne 500 g",
-   "original": "Sun Queen-Cashewkerne",
-   "prix": "6.70",
-   "ancien": "8.38",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Lindt Milch Extra Schokolade 100 g",
-   "original": "Lindt Tafelschokoladen (Milch Extra)",
-   "prix": "2.56",
-   "ancien": "3.20",
-   "rabais": 20,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Lachsfilets mit Haut 500 g",
-   "original": "Migros Lachsfilets mit Haut, ASC",
-   "prix": "8.80",
-   "ancien": "11.00",
-   "rabais": 19,
+   "produit": "Valflora Saurer Halbrahm 200 ml",
+   "original": "Valflora-Saurer Halbrahm, -Saucenhalbrahm und -M-Dessert",
+   "prix": "1.45",
+   "ancien": "1.70",
+   "rabais": 15,
    "fin": "2026-12-02"
   },
   {
@@ -1610,15 +1673,6 @@
    "original": "Kaki",
    "prix": "1.05",
    "ancien": "1.20",
-   "rabais": 12,
-   "fin": "2026-12-02"
-  },
-  {
-   "magasin": "Migros",
-   "produit": "Partytorte 610 g",
-   "original": "Partytorte",
-   "prix": "6.95",
-   "ancien": "7.95",
    "rabais": 12,
    "fin": "2026-12-02"
   },
@@ -1633,25 +1687,25 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Kiwi Gold",
+   "produit": "Extra Kiwi Gold (pièce)",
    "original": "Extra Kiwi Gold",
-   "prix": "1.00",
+   "prix": "1.–",
    "ancien": "",
    "rabais": null,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Migros",
-   "produit": "Baumnüsse Grenoble 250 g",
+   "produit": "Extra Baumnüsse Grenoble 250 g",
    "original": "Extra Baumnüsse Grenoble",
-   "prix": "1.00",
+   "prix": "1.–",
    "ancien": "",
    "rabais": null,
    "fin": "2026-12-02"
   },
   {
    "magasin": "Migros",
-   "produit": "Mango",
+   "produit": "Mango (pièce)",
    "original": "Mango",
    "prix": "1.50",
    "ancien": "",
@@ -1660,9 +1714,9 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Gurken",
+   "produit": "Gurken (pièce)",
    "original": "Gurken",
-   "prix": "1.00",
+   "prix": "1.–",
    "ancien": "",
    "rabais": null,
    "fin": "2026-12-02"
@@ -1705,11 +1759,92 @@
   },
   {
    "magasin": "Migros",
-   "produit": "Sélection Panettone 1 kg",
-   "original": "Sélection Panettone",
-   "prix": "21.40",
-   "ancien": "",
-   "rabais": null,
+   "produit": "Alle frischen Migros Bio Pilze (Champignons braun 250 g)",
+   "original": "Alle frischen Migros Bio Pilze",
+   "prix": "3.16",
+   "ancien": "3.95",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Bio Kefir Nature Drink und Joghurt 180 g",
+   "original": "Bio Kefir Nature Drink und Joghurt",
+   "prix": "0.84",
+   "ancien": "1.05",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Migros Bio-Gemüse-Kartoffel-Plätzli 2 x 180 g",
+   "original": "Migros Bio-Gemüse-Kartoffel-Plätzli oder -Crispy Tofu",
+   "prix": "6.30",
+   "ancien": "7.90",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Kiri-Doppelrahm Frischkäse 432 g",
+   "original": "Kiri-Doppelrahm Frischkäse oder -Dippi",
+   "prix": "7.65",
+   "ancien": "9.60",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Garofalo Frische-Pasta gekühlt, Tortellini Prosciutto crudo 250 g",
+   "original": "Gesamtes Garofalo Frische-Pasta-Sortiment gekühlt",
+   "prix": "5.20",
+   "ancien": "6.50",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Raccard Raclettescheiben aromatisiert 900 g",
+   "original": "Alle aromatisierten Raccard Raclettescheiben",
+   "prix": "18.80",
+   "ancien": "23.50",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Alfredo Mozzarella Kugel 150 g",
+   "original": "Alle Alfredo Mozzarellas",
+   "prix": "1.20",
+   "ancien": "1.50",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Sun Queen Cashewkerne 500 g",
+   "original": "Sun Queen-Cashew- oder -Walnusskerne sowie -Nussmischung",
+   "prix": "6.70",
+   "ancien": "8.38",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Lindt Milch Extra Tafelschokolade 100 g (chocolat à cuisiner)",
+   "original": "Alle Lindt Tafelschokoladen",
+   "prix": "2.56",
+   "ancien": "3.20",
+   "rabais": 20,
+   "fin": "2026-12-02"
+  },
+  {
+   "magasin": "Migros",
+   "produit": "Heinz Ketchup 500 ml",
+   "original": "Heinz-Ketchup, -Mayonnaise und -Kaltsaucen",
+   "prix": "2.48",
+   "ancien": "3.10",
+   "rabais": 20,
    "fin": "2026-12-02"
   }
  ]
